@@ -654,7 +654,7 @@
   location: Online
   format: online
   url: https://www.amsmusicology.org/calendar/2026-ams-annual-meeting-online/
-  status: ongoing
+  status: past
   verified: true
   source: https://www.amsmusicology.org/events-calendar/?ical=1
   checked: '2026-11-10'
@@ -668,7 +668,7 @@
   end: '2026-11-18'
   location: Rome (DHI Rome)
   url: https://www.musicology.org/events/comparative-perspectives-on-genetic-criticism-in-music/
-  status: ongoing
+  status: past
   verified: true
   source: https://www.musicology.org/events/?ical=1
   checked: '2026-11-10'
@@ -686,7 +686,7 @@
   - type: deadline
     date: '2026-09-12'
     note: 'Deadline: Saturday, September 12, 2026'
-  status: upcoming
+  status: past
   verified: true
   source: https://societymusictheory.org/events
   checked: '2026-11-10'
@@ -703,7 +703,7 @@
   end: '2026-11-19'
   location: San Diego, CA
   url: https://apcsociety.org/
-  status: upcoming
+  status: past
   verified: true
   source: https://apcsociety.org/
   checked: '2026-11-10'
@@ -723,7 +723,7 @@
   - type: other
     date: '2026-06-15'
     note: Call for papers extended until June 15, 2026
-  status: upcoming
+  status: past
   verified: true
   source: https://societymusictheory.org/events
   checked: '2026-11-10'
@@ -742,7 +742,7 @@
   - type: deadline
     date: '2026-10-23'
     note: 'Deadline: Friday, October 23, 2026'
-  status: upcoming
+  status: past
   verified: true
   source: https://societymusictheory.org/events
   checked: '2026-11-10'
@@ -761,7 +761,7 @@
   location: Online (via Zoom)
   format: online
   url: http://ictmd.org/ictmd-dialogues-2026-programme-and-registration
-  status: upcoming
+  status: past
   verified: true
   source: https://ictmusic.org/events
   checked: '2026-11-10'
@@ -774,7 +774,7 @@
   end: '2026-12-01'
   location: Library of Congress, Washington, DC
   url: https://www.amsmusicology.org/calendar/john-adamss-on-the-transmigration-of-souls-and-9-11-memorialization/
-  status: upcoming
+  status: past
   verified: true
   source: https://www.amsmusicology.org/events-calendar/?ical=1
   checked: '2026-11-10'
@@ -787,7 +787,7 @@
   end: '2026-12-04'
   location: Vienna
   url: https://www.musicology.org/events/musikgeschichte-in-bildern-2-0-2/
-  status: upcoming
+  status: past
   verified: true
   source: https://www.musicology.org/events/?ical=1
   checked: '2026-11-10'
@@ -805,12 +805,28 @@
   - type: deadline
     date: '2026-10-26'
     note: 'Deadline: Monday, October 26, 2026'
-  status: upcoming
+  status: past
   verified: true
   source: https://societymusictheory.org/events
   checked: '2026-11-10'
   tags:
   - musicology
+- id: musicological-society-of-australia-50th-2026
+  series:
+  - smt-events
+  name: Musicological Society of Australia, 50th Annual meeting
+  type: conference
+  start: '2026-12-07'
+  location: Western Australia Performing Arts Academy, Perth
+  url: https://societymusictheory.org/events/musicological-society-australia-50th-annual-meeting-2026
+  deadlines:
+  - type: deadline
+    date: '2026-11-30'
+    note: 'Deadline: Monday, November 30, 2026'
+  verified: true
+  source: https://societymusictheory.org/events
+  checked: '2026-12-07'
+  status: ongoing
 - id: amps-apscom-2026
   series:
   - apscom
@@ -948,10 +964,16 @@
   - type: deadline
     date: '2026-09-15'
     note: call for proposals submission deadline
+  - type: other
+    date: '2026-12-18'
+    note: 100% refund if cancelled before or on 18 December.
+  - type: other
+    date: '2027-01-02'
+    note: 50% refund if cancelled before or on 2 January.
   status: upcoming
   verified: true
-  source: https://www.rma.ac.uk/?p=9887
-  checked: '2026-11-10'
+  source: https://www.rma.ac.uk/2026/11/21/registration-open-bfe-rma-research-students-conference-6-8-january-2027-in-oxford/
+  checked: '2026-12-07'
   notes: 'RMA call-for-proposals page. A third-party listing gave 4 Sep deadline; RMA page says 15 Sep 2026. Enquiries
     rmabfe27@music.ox.ac.uk. Changes: No longer unverified: dates and Oxford confirmed; format and deadline added'
 - id: ictm-2027
@@ -1230,6 +1252,38 @@
   tags:
   - computational
   - technology
+- id: henselfest-2027
+  series:
+  - smt-events
+  name: Henselfest
+  type: conference
+  start: '2027-04-01'
+  location: Berkeley, CA
+  url: https://societymusictheory.org/events/henselfest-2027
+  deadlines:
+  - type: deadline
+    date: '2026-11-18'
+    note: 'Deadline: Wednesday, November 18, 2026'
+  verified: true
+  source: https://societymusictheory.org/events
+  checked: '2026-12-07'
+  status: upcoming
+- id: institutional-resonances-2027-columbia-c
+  series:
+  - smt-events
+  name: 'Institutional Resonances: 2027 Columbia Current Musicology Student Conference'
+  type: conference
+  start: '2027-04-02'
+  end: '2027-04-03'
+  url: https://societymusictheory.org/events/institutional-resonances-2026
+  deadlines:
+  - type: deadline
+    date: '2027-01-03'
+    note: 'Deadline: Sunday, January 3, 2027'
+  verified: true
+  source: https://societymusictheory.org/events
+  checked: '2026-12-07'
+  status: upcoming
 - id: music-theory-society-of-new-york-state-a-2027
   series:
   - smt-events
@@ -1393,12 +1447,15 @@
   url: https://neuromusic.fondazione-mariani.org/neuromusic_IX
   verified: true
   source: https://neuromusic.fondazione-mariani.org/
-  checked: '2026-11-16'
+  checked: '2026-12-07'
   start: '2027-05-27'
   end: '2027-05-30'
   location: Tokyo, Japan
   format: hybrid
   status: upcoming
+  deadlines:
+  - type: registration
+    date: '2026-12-10'
 - id: mec-2027
   series:
   - mec
@@ -1643,6 +1700,7 @@
 - id: smt-2027
   series:
   - smt
+  - smt-events
   name: SMT 2027 Annual Meeting (50th)
   type: conference
   start: '2027-11-04'

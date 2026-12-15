@@ -654,7 +654,7 @@
   location: Online
   format: online
   url: https://www.amsmusicology.org/calendar/2026-ams-annual-meeting-online/
-  status: ongoing
+  status: past
   verified: true
   source: https://www.amsmusicology.org/events-calendar/?ical=1
   checked: '2026-11-10'
@@ -668,7 +668,7 @@
   end: '2026-11-18'
   location: Rome (DHI Rome)
   url: https://www.musicology.org/events/comparative-perspectives-on-genetic-criticism-in-music/
-  status: ongoing
+  status: past
   verified: true
   source: https://www.musicology.org/events/?ical=1
   checked: '2026-11-10'
@@ -686,7 +686,7 @@
   - type: deadline
     date: '2026-09-12'
     note: 'Deadline: Saturday, September 12, 2026'
-  status: upcoming
+  status: past
   verified: true
   source: https://societymusictheory.org/events
   checked: '2026-11-10'
@@ -703,7 +703,7 @@
   end: '2026-11-19'
   location: San Diego, CA
   url: https://apcsociety.org/
-  status: upcoming
+  status: past
   verified: true
   source: https://apcsociety.org/
   checked: '2026-11-10'
@@ -723,7 +723,7 @@
   - type: other
     date: '2026-06-15'
     note: Call for papers extended until June 15, 2026
-  status: upcoming
+  status: past
   verified: true
   source: https://societymusictheory.org/events
   checked: '2026-11-10'
@@ -742,7 +742,7 @@
   - type: deadline
     date: '2026-10-23'
     note: 'Deadline: Friday, October 23, 2026'
-  status: upcoming
+  status: past
   verified: true
   source: https://societymusictheory.org/events
   checked: '2026-11-10'
@@ -761,7 +761,7 @@
   location: Online (via Zoom)
   format: online
   url: http://ictmd.org/ictmd-dialogues-2026-programme-and-registration
-  status: upcoming
+  status: past
   verified: true
   source: https://ictmusic.org/events
   checked: '2026-11-10'
@@ -774,7 +774,7 @@
   end: '2026-12-01'
   location: Library of Congress, Washington, DC
   url: https://www.amsmusicology.org/calendar/john-adamss-on-the-transmigration-of-souls-and-9-11-memorialization/
-  status: upcoming
+  status: past
   verified: true
   source: https://www.amsmusicology.org/events-calendar/?ical=1
   checked: '2026-11-10'
@@ -787,7 +787,7 @@
   end: '2026-12-04'
   location: Vienna
   url: https://www.musicology.org/events/musikgeschichte-in-bildern-2-0-2/
-  status: upcoming
+  status: past
   verified: true
   source: https://www.musicology.org/events/?ical=1
   checked: '2026-11-10'
@@ -805,7 +805,7 @@
   - type: deadline
     date: '2026-10-26'
     note: 'Deadline: Monday, October 26, 2026'
-  status: upcoming
+  status: past
   verified: true
   source: https://societymusictheory.org/events
   checked: '2026-11-10'
@@ -826,7 +826,7 @@
     date: '2026-05-06'
   - type: notification
     date: '2026-05-29'
-  status: upcoming
+  status: past
   verified: false
   source: https://sempre.org.uk/conference/amps-apscom-2026-conference/
   checked: '2026-11-10'
@@ -843,7 +843,7 @@
   end: '2026-12-10'
   location: NY
   url: https://www.amsmusicology.org/calendar/filling-up-toolkit/
-  status: upcoming
+  status: past
   verified: true
   source: https://www.amsmusicology.org/events-calendar/?ical=1
   checked: '2026-11-10'
@@ -867,7 +867,7 @@
       report of 6 Nov likely confused with the submission-opens date of 6 Oct
   - type: notification
     date: '2026-11-18'
-  status: upcoming
+  status: past
   verified: true
   source: https://www.qmul.ac.uk/dmrn/dmrn21/
   checked: '2026-11-10'
@@ -882,7 +882,7 @@
   end: '2026-12-12'
   location: New York University, 20 Cooper Square, Floor 3, New York, NY, 10003, United States
   url: https://www.amsmusicology.org/calendar/2026-music-leadership-forum/
-  status: upcoming
+  status: past
   verified: true
   source: https://www.amsmusicology.org/events-calendar/?ical=1
   checked: '2026-11-10'
@@ -896,7 +896,7 @@
   location: Baltimore, Maryland, USA (Baltimore Marriott Waterfront, per search snippets)
   format: in-person
   url: https://acousticalsociety.org/asa-meetings/
-  status: upcoming
+  status: ongoing
   verified: false
   source: third-party listing only (showsbee.com)
   checked: '2026-11-10'
@@ -1041,6 +1041,19 @@
   checked: '2026-11-10'
   tags:
   - theory
+- id: ams-2027
+  series:
+  - ams
+  name: AMS Greater New York Chapter Meeting
+  type: conference
+  start: '2027-02-20'
+  end: '2027-02-20'
+  location: Online
+  url: https://www.amsmusicology.org/calendar/ams-greater-new-york-chapter-meeting-6/
+  verified: true
+  source: https://www.amsmusicology.org/events-calendar/?ical=1
+  checked: '2026-12-15'
+  status: upcoming
 - id: call-for-papers-14th-annual-gamut-studen-2027
   series:
   - smt-events
@@ -1155,6 +1168,39 @@
   tags:
   - theory
   end: '2027-03-06'
+- id: university-of-toronto-music-graduate-con-2027
+  series:
+  - smt-events
+  name: University of Toronto Music Graduate Conference
+  type: conference
+  start: '2027-03-06'
+  location: Edward Johnson Building (Faculty of Music) at the University of Toronto
+  format: in-person
+  url: https://societymusictheory.org/events/university-toronto-music-graduate-conference-2027
+  deadlines:
+  - type: deadline
+    date: '2027-01-10'
+    note: 'Deadline: Sunday, January 10, 2027'
+  verified: true
+  source: https://societymusictheory.org/events
+  checked: '2026-12-15'
+  status: upcoming
+- id: northeast-conference-of-music-theorists-2027
+  series:
+  - smt-events
+  name: Northeast Conference of Music Theorists
+  type: conference
+  start: '2027-03-12'
+  location: Mansfield, Connecticut (UConn)
+  url: https://societymusictheory.org/events/northeast-conference-music-theorists-2027
+  deadlines:
+  - type: deadline
+    date: '2027-01-15'
+    note: 'Deadline: Friday, January 15, 2027'
+  verified: true
+  source: https://societymusictheory.org/events
+  checked: '2026-12-15'
+  status: upcoming
 - id: north-american-conference-on-video-game-2027
   series:
   - smt-events
@@ -1176,6 +1222,22 @@
   tags:
   - musicology
   - theory
+- id: sharjah-music-symposium-making-music-wit-2027
+  series:
+  - smt-events
+  name: 'Sharjah Music Symposium: Making Music with/in the Global South'
+  type: conference
+  start: '2027-03-13'
+  location: Sharjah, UAE
+  url: https://societymusictheory.org/events/sharjah-music-symposium-making-music-global-south-2027
+  deadlines:
+  - type: deadline
+    date: '2027-01-10'
+    note: 'Deadline: Sunday, January 10, 2027'
+  verified: true
+  source: https://societymusictheory.org/events
+  checked: '2026-12-15'
+  status: upcoming
 - id: joint-conference-of-the-south-central-so-2027
   series:
   - smt-events
@@ -1230,6 +1292,22 @@
   tags:
   - computational
   - technology
+- id: institutional-resonances-2027-columbia-c
+  series:
+  - smt-events
+  name: 'Institutional Resonances: 2027 Columbia Current Musicology Student Conference'
+  type: conference
+  start: '2027-04-02'
+  end: '2027-04-03'
+  url: https://societymusictheory.org/events/institutional-resonances-2026
+  deadlines:
+  - type: deadline
+    date: '2027-01-03'
+    note: 'Deadline: Sunday, January 3, 2027'
+  verified: true
+  source: https://societymusictheory.org/events
+  checked: '2026-12-15'
+  status: upcoming
 - id: music-theory-society-of-new-york-state-a-2027
   series:
   - smt-events
@@ -1533,6 +1611,18 @@
   checked: '2026-11-16'
   status: upcoming
   url: https://icmc2027-taiwan.pages.dev/
+- id: sma-2027
+  series:
+  - sma
+  name: SMA Annual Meeting 2027
+  type: conference
+  start: '2027-07-05'
+  end: '2027-07-07'
+  location: Cardiff University
+  verified: true
+  source: https://www.sma.ac.uk/events/forthcoming/
+  checked: '2026-12-15'
+  status: upcoming
 - id: ims-2027
   series:
   - ims
@@ -1643,6 +1733,7 @@
 - id: smt-2027
   series:
   - smt
+  - smt-events
   name: SMT 2027 Annual Meeting (50th)
   type: conference
   start: '2027-11-04'
@@ -1752,6 +1843,16 @@
   checked: '2026-11-10'
   notes: 'Dates not listed. The 2028 reading is from a single banner sentence summarised by WebFetch; worth a recheck.
     Changes: year resolved: site banner says next meeting at McMaster in 2028 (not 2027)'
+- id: sma-zoom-colloquia
+  series:
+  - sma
+  name: SMA Zoom Colloquia
+  type: conference
+  format: online
+  url: https://www.sma.ac.uk/sma-zoom-colloquium/
+  verified: true
+  source: https://www.sma.ac.uk/events/forthcoming/
+  checked: '2026-12-15'
 - id: smpc-2026
   series:
   - smpc

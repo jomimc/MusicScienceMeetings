@@ -43,8 +43,7 @@ Generated from `events.yaml` and `sources.yaml` on 2026-12-15 by `scripts/build_
 | 2027-04-22 – 2027-04-24 | [Sound In/As Theory: Means and Meanings in Motion](https://societymusictheory.org/events/sound-theory-means-and-meanings-motion-2027) | Eastman School of Music, University of Rochester (NY) | 2027-01-06 (deadline) |
 | 2027-04-23 | [Music and/as Process Study Group Annual Conference, 2027](https://www.rma.ac.uk/2026/10/31/call-for-proposals-music-and-as-process-study-group-annual-conference-2027/) | The Open University, Milton Keynes | 2027-01-08 (notification) |
 | 2027-05-05 – 2027-05-06 | [Music and the Extended Mind: A Conference on Musical Intelligence in the 21st Century](https://music.fsu.edu/c21mp/) | Florida State University |  |
-| 2027-05-05 – 2027-05-07 | [NOVA Contemporary Music Meeting 2027 – Displaced Sounds: Music and Algorithms](https://societymusictheory.org/events/nova-contemporary-music-meeting-2027-displaced-sounds-music-and-algorithms-2027) | Mafra (near Lisnob), Portugal | 2026-12-15 (deadline) |
-| 2027-05-12 – 2027-05-15 | [14th SWS International Scientific Conference on Arts & Humanities — The Renaissance Reimagined](https://societymusictheory.org/events/14th-sws-international-scientific-conference-arts-humanities-renaissance-reimagined-2027) | Bologna, Italy; planned scientific field session in Venice on 14 May | 2027-03-22 (deadline) |
+| 2027-05-05 – 2027-05-07 | [NOVA Contemporary Music Meeting 2027 – Displaced Sounds: Music and Algorithms](https://societymusictheory.org/events/nova-contemporary-music-meeting-2027-displaced-sounds-music-and-algorithms-2027) | Mafra (near Lisbon), Portugal | 2026-12-15 (deadline) |
 | 2027-05-16 – 2027-05-21 | [ICASSP 2027 (IEEE International Conference on Acoustics, Speech, and Signal Processing)](https://2027.ieeeicassp.org/) | Toronto, Canada |  |
 | 2027-05-17 – 2027-05-20 | [MHRI 5th Annual Conference (Music and Health Research Institute)](https://www.uottawa.ca/research-innovation/events-all/music-health/fifth-conference) | University of Ottawa, Canada | 2027-01-15 (notification) |
 | 2027-05-20 – 2027-05-22 | [Music Theory Midwest Annual Conference](https://societymusictheory.org/events/music-theory-midwest-annual-conerence-2027) | Michigan State University (East Lansing, MI) | 2027-01-31 (deadline) |
@@ -65,14 +64,13 @@ Generated from `events.yaml` and `sources.yaml` on 2026-12-15 by `scripts/build_
 | 2027-07-02 – 2027-07-08 | [ICMC Conference 2027](https://icmc2027-taiwan.pages.dev/) | Kainan University, Taoyuan, Taiwan |  |
 | 2027-07-05 – 2027-07-07 | [SMA Annual Meeting 2027](https://www.sma.ac.uk/events/forthcoming/) | Cardiff University |  |
 | 2027-07-07 – 2027-07-09 | [14 Biennial Conference on Music Since 1900](https://societymusictheory.org/events/14-biennial-conference-music-1900-2027) | Melbourne, Australia |  |
-| 2027-07-15 – 2027-07-18 | [Eighth Performance Studies International Conference](https://societymusictheory.org/events/eighth-performance-studies-international-conference-2027) | School of Music, University of Leeds, UK | 2027-01-31 (notification) |
+| 2027-07-15 – 2027-07-18 | [Eighth Performance Studies International Conference](https://societymusictheory.org/events/eighth-performance-studies-international-conference-2027) | School of Music, University of Leeds, UK |  |
 | 2027-08-02 – 2027-08-06 | [IMS2027 "Musical Ecosystems" (22nd IMS Congress)](https://ims2027.musicology.org) | Stavanger, Norway |  |
 | 2027-08-07 – 2027-08-13 | [IJCAI 2027 Special Track on AI, the Arts and Creativity](https://societymusictheory.org/events/ijcai-2027-special-track-ai-arts-and-creativity-2027) | Kyoto, Japan | 2027-01-11 (deadline) |
 | 2027-08-12 – 2027-08-14 | [SysMus27 (20th International Conference of Students of Systematic Musicology)](https://www.helsinki.fi/en/conferences/sysmus27) | University of Helsinki, Finland | 2027-02-07 (abstract) |
 | 2027-08-16 – 2027-08-20 | [ICMPC-ESCOM 2027 (19th ICMPC / 13th ESCOM)](https://www.jyu.fi/en/events/icmpc-escom-2027-conference) | Helsinki, Finland | 2027-04-18 (early registration) |
 | 2027-08-18 – 2027-08-20 | [AIMC 2027 (AI Music Creativity Conference)](https://2027.aimusiccreativity.org/) | Montréal, Canada | 2027-02-21 (abstract) |
 | 2027-08-24 – 2027-08-27 | [DAFx27](https://dafx27.deib.polimi.it/) | Cremona Campus of Politecnico di Milano, Cremona, Italy |  |
-| 2027-08-25 – 2027-08-30 | [SWS ISCSS + ISCAH 2027 – Social Sciences, Arts and Humanities](https://societymusictheory.org/events/sws-iscss-iscah-2027-social-sciences-arts-and-humanities-2027) | Flamingo Grand Congress Centre, Albena, Bulgaria | 2027-08-03 (deadline) |
 | 2027-09-01 – 2027-09-03 | [Royal Musical Association Annual Conference 2027](https://www.rma.ac.uk/2026/11/27/call-for-proposals-royal-musical-association-annual-conference-2027-university-of-york-1-3-september-2027/) | University of York, UK | 2027-01-31 (abstract) |
 | 2027-09-06 – 2027-09-10 | [ISMIR 2027](https://ismir2027.ismir.net) | Mile End Campus, Queen Mary University of London, UK | 2027-03-09 (abstract) |
 | 2027-09-11 | [DLfM 2027 (14th International Conference on Digital Libraries for Musicology)](https://dlfm.info/) | University of Oxford e-Research Centre, Oxford, UK | 2027-01-22 (call opens) |
@@ -105,14 +103,12 @@ Generated from `events.yaml` and `sources.yaml` on 2026-12-15 by `scripts/build_
 | 2027-01-14 | deadline — Deadline: Thursday, January 14, 2027 | [Emo Con: The Sophomore Album](https://societymusictheory.org/events/emo-con-sophomore-album-2027) |
 | 2027-01-15 | deadline — Deadline: Friday, January 15, 2027 | [Northeast Conference of Music Theorists](https://societymusictheory.org/events/northeast-conference-music-theorists-2027) |
 | 2027-01-15 | notification | [AAWM Special Topics Symposium: Colouring Global Voices - Vocal Timbre in World Music Traditions](https://conferences.iftawm.org/) |
-| 2027-01-15 | abstract | [Emo Con: The Sophomore Album](https://societymusictheory.org/events/emo-con-sophomore-album-2027) |
 | 2027-01-15 | notification | [MHRI 5th Annual Conference (Music and Health Research Institute)](https://www.uottawa.ca/research-innovation/events-all/music-health/fifth-conference) |
 | 2027-01-15 | deadline — Deadline: Friday, January 15, 2027 | [Polystylism in Music and the Arts](https://societymusictheory.org/events/polystylism-music-and-arts-2027) |
 | 2027-01-18 | notification | [BFE Spring Symposium 2027 (British Forum for Ethnomusicology)](https://bfe.org.uk/conf/bfe-2027-spring-symposium-bath-spa-university) |
 | 2027-01-22 | call opens | [DLfM 2027 (14th International Conference on Digital Libraries for Musicology)](https://dlfm.info/) |
 | 2027-01-25 | abstract — Also paper submission period for FA27 Proceedings ends | [Acoustics '27 (joint ASA / EAA meeting)](https://acoustics27.com/) |
 | 2027-01-31 | deadline — Deadline: Sunday, January 31, 2027 | [Music Theory Midwest Annual Conference](https://societymusictheory.org/events/music-theory-midwest-annual-conerence-2027) |
-| 2027-01-31 | notification | [Eighth Performance Studies International Conference](https://societymusictheory.org/events/eighth-performance-studies-international-conference-2027) |
 | 2027-01-31 | abstract | [Royal Musical Association Annual Conference 2027](https://www.rma.ac.uk/2026/11/27/call-for-proposals-royal-musical-association-annual-conference-2027-university-of-york-1-3-september-2027/) |
 | 2027-02-01 | notification | [Emo Con: The Sophomore Album](https://societymusictheory.org/events/emo-con-sophomore-album-2027) |
 | 2027-02-03 | paper | [Call for Papers - 14th Annual GAMuT Student Conference](https://societymusictheory.org/events/call-papers-14th-annual-gamut-student-conference-2027) |
@@ -124,29 +120,23 @@ Generated from `events.yaml` and `sources.yaml` on 2026-12-15 by `scripts/build_
 | 2027-02-21 | abstract | [AIMC 2027 (AI Music Creativity Conference)](https://2027.aimusiccreativity.org/) |
 | 2027-02-22 | abstract | [ICCC'27 (18th International Conference on Computational Creativity)](https://computationalcreativity.net/iccc27/) |
 | 2027-02-26 | early registration — early bird; booking link not yet live | [Musical Care International Conference (inaugural)](https://www.qmu.ac.uk/news-and-events/events-listing/musical-care-international-conference) |
-| 2027-02-28 | registration | [Eighth Performance Studies International Conference](https://societymusictheory.org/events/eighth-performance-studies-international-conference-2027) |
 | 2027-02-28 | paper | [AIMC 2027 (AI Music Creativity Conference)](https://2027.aimusiccreativity.org/) |
 | 2027-03-01 | paper | [ICCC'27 (18th International Conference on Computational Creativity)](https://computationalcreativity.net/iccc27/) |
 | 2027-03-01 | notification | [SysMus27 (20th International Conference of Students of Systematic Musicology)](https://www.helsinki.fi/en/conferences/sysmus27) |
 | 2027-03-09 | abstract — tentative | [ISMIR 2027](https://ismir2027.ismir.net) |
 | 2027-03-15 | early registration — Early bird deadline | [Acoustics '27 (joint ASA / EAA meeting)](https://acoustics27.com/) |
 | 2027-03-16 | paper — tentative | [ISMIR 2027](https://ismir2027.ismir.net) |
-| 2027-03-22 | deadline — Deadline: Monday, March 22, 2027 | [14th SWS International Scientific Conference on Arts & Humanities — The Renaissance Reimagined](https://societymusictheory.org/events/14th-sws-international-scientific-conference-arts-humanities-renaissance-reimagined-2027) |
 | 2027-04-01 | notification — No later than | [IASPM 2027 (24th) "Pop! Goes the World!!!"](https://www.iaspm.net/iaspm-international-conference/) |
 | 2027-04-04 | registration | [TENOR 2027](https://orpheusinstituut.be/en/news-and-events/tenor2027) |
 | 2027-04-05 | registration — Registration deadline for authors | [Music Encoding Conference 2027](https://lists.uni-paderborn.de/pipermail/mei-l/2026/002901.html) |
 | 2027-04-09 | paper | [DLfM 2027 (14th International Conference on Digital Libraries for Musicology)](https://dlfm.info/) |
 | 2027-04-14 | abstract | [WASPAA 2027](https://waspaa.com/) |
 | 2027-04-18 | early registration | [ICMPC-ESCOM 2027 (19th ICMPC / 13th ESCOM)](https://www.jyu.fi/en/events/icmpc-escom-2027-conference) |
-| 2027-04-19 | other — Workshop/open lesson/art class/case-study proposals: 19 April 2027 | [14th SWS International Scientific Conference on Arts & Humanities — The Renaissance Reimagined](https://societymusictheory.org/events/14th-sws-international-scientific-conference-arts-humanities-renaissance-reimagined-2027) |
 | 2027-04-21 | notification | [ICCC'27 (18th International Conference on Computational Creativity)](https://computationalcreativity.net/iccc27/) |
 | 2027-04-21 | notification | [IJCAI 2027 Special Track on AI, the Arts and Creativity](https://societymusictheory.org/events/ijcai-2027-special-track-ai-arts-and-creativity-2027) |
 | 2027-04-21 | paper | [WASPAA 2027](https://waspaa.com/) |
-| 2027-04-26 | paper | [14th SWS International Scientific Conference on Arts & Humanities — The Renaissance Reimagined](https://societymusictheory.org/events/14th-sws-international-scientific-conference-arts-humanities-renaissance-reimagined-2027) |
-| 2027-04-29 | other — Poster PDF for conference printing: 29 April 2027 | [14th SWS International Scientific Conference on Arts & Humanities — The Renaissance Reimagined](https://societymusictheory.org/events/14th-sws-international-scientific-conference-arts-humanities-renaissance-reimagined-2027) |
 | 2027-05-03 | other — Last changes to abstracts for publication | [Music Encoding Conference 2027](https://lists.uni-paderborn.de/pipermail/mei-l/2026/002901.html) |
 | 2027-05-03 | notification | [AIMC 2027 (AI Music Creativity Conference)](https://2027.aimusiccreativity.org/) |
-| 2027-05-05 | registration | [14th SWS International Scientific Conference on Arts & Humanities — The Renaissance Reimagined](https://societymusictheory.org/events/14th-sws-international-scientific-conference-arts-humanities-renaissance-reimagined-2027) |
 | 2027-05-19 | other — Final program release | [Acoustics '27 (joint ASA / EAA meeting)](https://acoustics27.com/) |
 | 2027-06-02 | notification — tentative | [ISMIR 2027](https://ismir2027.ismir.net) |
 | 2027-06-04 | notification | [DLfM 2027 (14th International Conference on Digital Libraries for Musicology)](https://dlfm.info/) |
@@ -160,15 +150,12 @@ Generated from `events.yaml` and `sources.yaml` on 2026-12-15 by `scripts/build_
 | 2027-07-22 | other — Registration and payment due for at least one presenting author per accepted full or short paper: July 22, 2027 | [DLfM 2027 (14th International Conference on Digital Libraries for Musicology)](https://dlfm.info/) |
 | 2027-07-25 | registration | [SysMus27 (20th International Conference of Students of Systematic Musicology)](https://www.helsinki.fi/en/conferences/sysmus27) |
 | 2027-07-31 | registration | [ICMPC-ESCOM 2027 (19th ICMPC / 13th ESCOM)](https://www.jyu.fi/en/events/icmpc-escom-2027-conference) |
-| 2027-08-03 | deadline — Deadline: Tuesday, August 3, 2027 | [SWS ISCSS + ISCAH 2027 – Social Sciences, Arts and Humanities](https://societymusictheory.org/events/sws-iscss-iscah-2027-social-sciences-arts-and-humanities-2027) |
 | 2027-08-08 | registration | [AIMC 2027 (AI Music Creativity Conference)](https://2027.aimusiccreativity.org/) |
 | 2027-08-15 | late registration | [ICMPC-ESCOM 2027 (19th ICMPC / 13th ESCOM)](https://www.jyu.fi/en/events/icmpc-escom-2027-conference) |
-| 2027-08-17 | paper | [SWS ISCSS + ISCAH 2027 – Social Sciences, Arts and Humanities](https://societymusictheory.org/events/sws-iscss-iscah-2027-social-sciences-arts-and-humanities-2027) |
 | 2027-09-03 | registration | [DLfM 2027 (14th International Conference on Digital Libraries for Musicology)](https://dlfm.info/) |
 
 ## Announced, dates not yet published
 
-- [AIMC 2028 Conference](https://aimusiccreativity.org/2026/09/25/Welcoming-bids-for-2028/)
 - [Evolang XVII (Nijmegen 2028)](https://www.evolang.org/) — Nijmegen, Netherlands
 - [ICAD 2027 (32nd International Conference on Auditory Display)](https://icad.org/) — Athens, Greece
 - [ISPS 2027](https://performancescience.org/conference/isps-2027/) — Rio de Janeiro, Brazil (Location confirmed; dates still unpublished. Page also contains stale ISPS 2025 Shanghai programme text (29 Oct-1 Nov 2025); ignore.)

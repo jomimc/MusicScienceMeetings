@@ -1080,7 +1080,6 @@
   checked: '2026-12-15'
   tags:
   - theory
-  format: in-person
 - id: ams-southeast-chapter-2027
   series:
   - ams
@@ -1120,7 +1119,6 @@
   - theory
   - musicology
   end: '2027-02-20'
-  format: in-person
 - id: mind-music-and-body-a-cross-disciplinary-2027
   series:
   - smpc-events
@@ -1180,7 +1178,6 @@
   tags:
   - performance
   - theory
-  format: in-person
 - id: imsea2027-9th-ims-east-asia-regional-mee
   series:
   - ims
@@ -1195,7 +1192,6 @@
   source: https://www.musicology.org/events/imsea2027/
   checked: '2026-12-15'
   notes: Dates from IMS iCal; full name and location from IMS events page (survey agent).
-  format: in-person
 - id: fsu-mts-forum-44th-annual-music-theory-f-2027
   series:
   - smt-events
@@ -1311,7 +1307,6 @@
   tags:
   - theory
   end: '2027-03-20'
-  format: in-person
 - id: 30th-annual-graduate-students-in-music-g-2027
   series:
   - smt-events
@@ -1366,7 +1361,6 @@
   source: https://societymusictheory.org/events/henselfest-2027
   checked: '2026-12-15'
   end: '2027-04-03'
-  format: in-person
   status: upcoming
 - id: institutional-resonances-2027-columbia-c
   series:
@@ -1423,7 +1417,6 @@
   checked: '2026-12-15'
   tags:
   - musicology
-  format: in-person
 - id: bfe-spring-symposium-2027
   series:
   - user-submissions
@@ -1444,7 +1437,6 @@
   tags:
   - ethnomusicology
   status: upcoming
-  format: in-person
 - id: aawm-2027-symposium
   series:
   - aawm
@@ -1485,8 +1477,6 @@
   - type: deadline
     date: '2027-01-14'
     note: 'Deadline: Thursday, January 14, 2027'
-  - type: abstract
-    date: '2027-01-15'
   - type: notification
     date: '2027-02-01'
   verified: true
@@ -1531,7 +1521,6 @@
   deadlines:
   - type: registration
     date: '2027-04-04'
-  format: in-person
 - id: sound-in-as-theory-means-and-meanings-in-2027
   series:
   - smt-events
@@ -1596,7 +1585,7 @@
   name: 'NOVA Contemporary Music Meeting 2027 – Displaced Sounds: Music and Algorithms'
   type: conference
   start: '2027-05-05'
-  location: Mafra (near Lisnob), Portugal
+  location: Mafra (near Lisbon), Portugal
   url: https://societymusictheory.org/events/nova-contemporary-music-meeting-2027-displaced-sounds-music-and-algorithms-2027
   deadlines:
   - type: deadline
@@ -1606,34 +1595,6 @@
   source: https://societymusictheory.org/events/nova-contemporary-music-meeting-2027-displaced-sounds-music-and-algorithms-2027
   checked: '2026-12-15'
   end: '2027-05-07'
-  status: upcoming
-- id: 14th-sws-international-scientific-confer-2027
-  series:
-  - smt-events
-  name: 14th SWS International Scientific Conference on Arts & Humanities — The Renaissance Reimagined
-  type: conference
-  start: '2027-05-12'
-  location: Bologna, Italy; planned scientific field session in Venice on 14 May
-  url: https://societymusictheory.org/events/14th-sws-international-scientific-conference-arts-humanities-renaissance-reimagined-2027
-  deadlines:
-  - type: deadline
-    date: '2027-03-22'
-    note: 'Deadline: Monday, March 22, 2027'
-  - type: other
-    date: '2027-04-19'
-    note: 'Workshop/open lesson/art class/case-study proposals: 19 April 2027'
-  - type: paper
-    date: '2027-04-26'
-  - type: other
-    date: '2027-04-29'
-    note: 'Poster PDF for conference printing: 29 April 2027'
-  - type: registration
-    date: '2027-05-05'
-  verified: true
-  source: https://societymusictheory.org/events/14th-sws-international-scientific-conference-arts-humanities-renaissance-reimagined-2027
-  checked: '2026-12-15'
-  end: '2027-05-15'
-  format: in-person
   status: upcoming
 - id: icassp-2027
   series:
@@ -1945,7 +1906,6 @@
   - health
   region: Europe
   status: upcoming
-  format: in-person
   deadlines:
   - type: early_registration
     date: '2027-02-20'
@@ -2029,9 +1989,8 @@
     date: '2026-09-14'
     note: 'Deadline: Monday, September 14, 2026'
   - type: notification
-    date: '2027-01-31'
-  - type: registration
-    date: '2027-02-28'
+    date: null
+    note: January 2027
   verified: true
   source: https://societymusictheory.org/events/eighth-performance-studies-international-conference-2027
   checked: '2026-12-15'
@@ -2139,7 +2098,6 @@
   source: https://2027.aimusiccreativity.org/
   checked: '2026-12-15'
   status: upcoming
-  format: in-person
   deadlines:
   - type: abstract
     date: '2027-02-21'
@@ -2168,27 +2126,6 @@
   source: https://dafx27.deib.polimi.it/
   checked: '2026-12-15'
   notes: No deadlines listed on the page. Format description on page is generic.
-  format: in-person
-- id: sws-iscss-iscah-2027-social-sciences-art
-  series:
-  - smt-events
-  name: SWS ISCSS + ISCAH 2027 – Social Sciences, Arts and Humanities
-  type: conference
-  start: '2027-08-25'
-  location: Flamingo Grand Congress Centre, Albena, Bulgaria
-  format: hybrid
-  url: https://societymusictheory.org/events/sws-iscss-iscah-2027-social-sciences-arts-and-humanities-2027
-  deadlines:
-  - type: deadline
-    date: '2027-08-03'
-    note: 'Deadline: Tuesday, August 3, 2027'
-  - type: paper
-    date: '2027-08-17'
-  verified: true
-  source: https://societymusictheory.org/events/sws-iscss-iscah-2027-social-sciences-arts-and-humanities-2027
-  checked: '2026-12-15'
-  end: '2027-08-30'
-  status: upcoming
 - id: rma-annual-2027
   series:
   - rma
@@ -2262,7 +2199,6 @@
   checked: '2026-12-15'
   notes: Satellite of ISMIR 2027 (the day after it ends).
   status: upcoming
-  format: in-person
 - id: waspaa-2027
   series:
   - waspaa
@@ -2323,7 +2259,6 @@
   verified: true
   source: https://societymusictheory.org/events?page=2
   checked: '2026-12-15'
-  format: in-person
 - id: ams-annual-2027
   series:
   - ams
@@ -2370,20 +2305,6 @@
   source: https://nime.org/
   checked: '2026-11-10'
   status: upcoming
-- id: aimc-2028-conference
-  series:
-  - aimc
-  name: AIMC 2028 Conference
-  type: conference
-  url: https://aimusiccreativity.org/2026/09/25/Welcoming-bids-for-2028/
-  deadlines:
-  - type: deadline
-    date: '2026-12-01'
-    note: 'Deadline: 1 December 2026 (application submission to aimusic-steering@lists.sfu.ca) for bids to host
-      AIMC 2028'
-  verified: true
-  source: https://aimusiccreativity.org/2026/09/25/Welcoming-bids-for-2028/
-  checked: '2026-12-15'
 - id: evolang-xvii-nijmegen-2028
   series:
   - evolang

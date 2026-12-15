@@ -13,6 +13,7 @@ After the sources, every upcoming event's own page is re-read too.
 Pages whose cleaned text is unchanged since the last run (data/state.json) are not
 sent to the LLM again. Merging never deletes events; it fills empty fields, updates
 changed dates, applies deadline extensions, and never touches events/fields marked `locked`.
+Names containing an entry of data/ignore.yaml are never added.
 
 Usage:
   python3 scripts/update.py [--dry-run] [--force] [--only id1,id2] [--report FILE] [--today YYYY-MM-DD] [--pending REF]
@@ -43,6 +44,10 @@ ROOT = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (compatible; MusicScienceMeetings updater; +https://github.com/jomimc/MusicScienceMeetings)"
 MAX_FOLLOW = 8          # followed links per source
 MAX_SHIFT = 60          # days; a larger jump in start date is not treated as a reschedule
+# wording a page must contain before the LLM's `format` is believed (it tends to guess "in-person")
+FORMAT_RE = {"in-person": re.compile(r"\bin[- ]person|\bon[- ]?site\b|face[- ]to[- ]face", re.I),
+             "online": re.compile(r"\bonline|\bvirtual|\bzoom\b|\bremote", re.I),
+             "hybrid": re.compile(r"\bhybrid|\bonline|\bvirtual|\bzoom\b|\bremote|live-?stream", re.I)}
 MOVED_RE = re.compile(r"(has|have|we've|we|is) (now )?moved to|update your (links|bookmarks)", re.I)
 DATE_RE = re.compile(r"^(20[2-3]\d)-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$")
 CALL_RE = re.compile(r"annual meeting|conference|congress|symposium|workshop|call for (papers|proposals|abstracts)|cfp", re.I)
@@ -153,6 +158,8 @@ class Run:
         sp = ROOT / "data/state.json"
         self.state = json.loads(sp.read_text()) if sp.exists() else {"pages": {}}
         pending = getattr(args, "pending", None)  # scripts/intake.py doesn't set it
+        ip = ROOT / "data/ignore.yaml"
+        self.ignore = [s.lower() for s in (yaml.safe_load(ip.read_text()) or [])] if ip.exists() else []
         self.carried = self.carry_over(pending) if pending else []
         self.visited = set()  # pages read in this run
         self.client = None
@@ -215,6 +222,9 @@ class Run:
         if err:
             self.log["failed"].append((label, url, f"LLM: {err}"))
             self.state["pages"].pop(state_url or url, None)  # not read: try again next run
+        for x in (out.get("events", [out]) if out else []):
+            if x.get("format") and not FORMAT_RE[x["format"]].search(text):
+                x["format"] = None
         return out
 
     # ---------------------------------------------------------- normalisation
@@ -401,7 +411,7 @@ class Run:
 
     def merge(self, c, e=None):
         """Merge a candidate into event `e` (its own page was read), or else into the event it matches."""
-        if len(c["name"]) < 4 or self.is_past(c):
+        if len(c["name"]) < 4 or self.is_past(c) or any(s in c["name"].lower() for s in self.ignore):
             return
         e = e or self.match(c)
         if e is None:

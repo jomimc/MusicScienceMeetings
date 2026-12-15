@@ -3,6 +3,7 @@
 # Manual run: Actions tab -> "Weekly update" -> Run workflow (tick "force" to re-extract every page).
 # Needs: repository secret ANTHROPIC_API_KEY, and Settings -> Actions -> General ->
 #   "Allow GitHub Actions to create and approve pull requests".
+# While the pull request stays unmerged, each run adds to it: earlier finds are carried over.
 name: Weekly update
 
 on:
@@ -18,6 +19,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write  # to start the Validate workflow (a bot's pull request doesn't trigger it)
 
 concurrency:
   group: update
@@ -29,6 +31,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
@@ -37,7 +41,13 @@ jobs:
       - name: Update events
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python scripts/update.py --report report.md ${{ inputs.force && '--force' || '' }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          PENDING=""
+          if [ "$(gh pr list --head auto/weekly-update --state open --json number -q length)" != "0" ]; then
+            PENDING="--pending origin/auto/weekly-update"
+          fi
+          python scripts/update.py --report report.md $PENDING ${{ inputs.force && '--force' || '' }}
 
       - name: Rebuild site and data README
         run: |
@@ -60,8 +70,11 @@ jobs:
           git add data/ site/
           git commit -m "Weekly update $(date -u +%F)"
           git push --force origin "$BRANCH"
+          # keep earlier reports below the new one (GitHub limits the text to 65536 characters)
+          { cat report.md; gh pr list --head "$BRANCH" --state open --json body -q '.[0].body // ""'; } | python -c "import sys; sys.stdout.write(sys.stdin.read()[:60000])" > body.md
           if gh pr view "$BRANCH" --json state -q .state 2>/dev/null | grep -q OPEN; then
-            gh pr edit "$BRANCH" --title "Weekly update $(date -u +%F)" --body-file report.md
+            gh pr edit "$BRANCH" --title "Weekly update $(date -u +%F)" --body-file body.md
           else
             gh pr create --base main --head "$BRANCH" --title "Weekly update $(date -u +%F)" --body-file report.md
           fi
+          gh workflow run validate.yml --ref "$BRANCH"

@@ -47,6 +47,7 @@ RULES = """Rules:
 - Use only what the text states; never guess. Use null when something is not stated.
 - Dates as YYYY-MM-DD. For a deadline given as a range (e.g. "early-bird registration 13 January - 18 April"), use the END of the range as its date. If a date is only approximate (e.g. "mid January"), set date null and keep the wording in "text".
 - Deadline types: call_opens, abstract, paper, deadline (a submission deadline whose kind isn't stated), notification, early_registration, registration, late_registration, other.
+- Refund, cancellation and travel dates are not deadlines: leave them out.
 - format only if the text says in-person, online/virtual or hybrid.
 - Lines containing only "---" separate records on listing pages: never combine information across a "---".
 - Links in the text look like [label](url); resolve relative links against the page URL."""
@@ -79,7 +80,7 @@ def extract_list(client, text, page_url, source_name, today):
     prompt = f"""You are an extraction step in a conference-tracking pipeline. Today is {today}.
 Below is text extracted from {page_url} ({source_name}).
 
-List every event that is upcoming: its end date is on or after {today}, OR its dates are not stated but the text indicates a future edition. Skip past events and items that are not meetings (e.g. journal calls for papers). If the same event appears twice, list it once. Set needs_followup true when dates or deadlines are missing here and the event's own url should be read.
+List every event that is upcoming: its end date is on or after {today}, OR its dates are not stated but the text indicates a future edition. Skip past events and items that are not meetings (e.g. journal or book calls for papers, fellowships, recurring seminar or webinar series). If the same event appears twice, list it once. Set needs_followup true when dates or deadlines are missing here and the event's own url should be read.
 {RULES}
 
 <page>

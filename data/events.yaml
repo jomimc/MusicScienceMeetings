@@ -2023,8 +2023,7 @@
   url: https://performancescience.org/conference/isps-2027/
   deadlines:
   - type: call_opens
-    note: page says call for papers and registration details will be posted in September 2026 (not yet visible as
-      of fetch)
+    note: January 2027
   - type: deadline
     date: '2027-03-15'
     note: Submissions should be made by 15 March 2027.
@@ -2034,8 +2033,6 @@
   verified: true
   source: https://performancescience.org/conference/isps-2027/
   checked: '2026-12-15'
-  notes: Location confirmed; dates still unpublished. Page also contains stale ISPS 2025 Shanghai programme text
-    (29 Oct-1 Nov 2025); ignore.
   start: '2027-08-03'
   end: '2027-08-07'
 - id: ijcai-2027-special-track-on-ai-the-arts

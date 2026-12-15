@@ -3075,7 +3075,7 @@ window.EVENTS = [
   "deadlines": [
    {
     "type": "call_opens",
-    "note": "page says call for papers and registration details will be posted in September 2026 (not yet visible as of fetch)"
+    "note": "January 2027"
    },
    {
     "type": "deadline",

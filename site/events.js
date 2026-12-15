@@ -3167,28 +3167,6 @@ window.EVENTS = [
   ]
  },
  {
-  "id": "oxford-seminars-in-music-theory-and-anal",
-  "name": "Oxford Seminars in Music Theory and Analysis (OSiMTA)",
-  "series": [
-   "Society for Music Analysis (conference and TAGS)"
-  ],
-  "via": [],
-  "start": null,
-  "end": null,
-  "location": "Faculty of Music, University of Oxford",
-  "format": "not stated",
-  "regions": [
-   "Europe"
-  ],
-  "url": "https://www.music.ox.ac.uk/oxford-seminar-music-theory-analysis-osimta",
-  "deadlines": [],
-  "status": null,
-  "verified": true,
-  "tags": [
-   "theory"
-  ]
- },
- {
   "id": "rppw-21",
   "name": "RPPW 21",
   "series": [

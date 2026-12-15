@@ -2058,16 +2058,6 @@
   checked: '2026-11-10'
   notes: Location confirmed; dates still unpublished. Page also contains stale ISPS 2025 Shanghai programme text
     (29 Oct-1 Nov 2025); ignore.
-- id: oxford-seminars-in-music-theory-and-anal
-  series:
-  - sma
-  name: Oxford Seminars in Music Theory and Analysis (OSiMTA)
-  type: conference
-  location: Faculty of Music, University of Oxford
-  url: https://www.music.ox.ac.uk/oxford-seminar-music-theory-analysis-osimta
-  verified: true
-  source: https://www.sma.ac.uk/events/forthcoming/
-  checked: '2026-11-10'
 - id: rppw-21
   series:
   - rppw

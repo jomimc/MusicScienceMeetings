@@ -120,7 +120,6 @@ Generated from `events.yaml` and `sources.yaml` on 2026-12-15 by `scripts/build_
 - [Evolang XVII (Nijmegen 2028)](https://www.evolang.org/) — Nijmegen, Netherlands
 - [ICAD 2027 (32nd International Conference on Auditory Display)](https://icad.org/) — Athens, Greece
 - [ISPS 2027](https://performancescience.org/conference/isps-2027/) — Rio de Janeiro, Brazil (Location confirmed; dates still unpublished. Page also contains stale ISPS 2025 Shanghai programme text (29 Oct-1 Nov 2025); ignore.)
-- [Oxford Seminars in Music Theory and Analysis (OSiMTA)](https://www.music.ox.ac.uk/oxford-seminar-music-theory-analysis-osimta) — Faculty of Music, University of Oxford
 - [RPPW 21](https://www.rppw.org/) — McMaster University, Hamilton, Canada (No dates yet. rppw.org (read 2026-12-15): "Next meeting will be at McMaster University, Canada, in 2028".)
 
 ## Past editions

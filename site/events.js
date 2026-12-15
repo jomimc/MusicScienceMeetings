@@ -3058,6 +3058,43 @@ window.EVENTS = [
   ]
  },
  {
+  "id": "isps-2027",
+  "name": "ISPS 2027",
+  "series": [
+   "International Symposium on Performance Science"
+  ],
+  "via": [],
+  "start": "2027-08-03",
+  "end": "2027-08-07",
+  "location": "Rio de Janeiro, Brazil",
+  "format": "not stated",
+  "regions": [
+   "Latin America"
+  ],
+  "url": "https://performancescience.org/conference/isps-2027/",
+  "deadlines": [
+   {
+    "type": "call_opens",
+    "note": "page says call for papers and registration details will be posted in September 2026 (not yet visible as of fetch)"
+   },
+   {
+    "type": "deadline",
+    "date": "2027-03-15",
+    "note": "Submissions should be made by 15 March 2027."
+   },
+   {
+    "type": "notification",
+    "date": "2027-04-15"
+   }
+  ],
+  "status": "upcoming",
+  "verified": true,
+  "tags": [
+   "cognition",
+   "performance"
+  ]
+ },
+ {
   "id": "ijcai-2027-special-track-on-ai-the-arts",
   "name": "IJCAI 2027 Special Track on AI, the Arts and Creativity",
   "series": [],
@@ -3592,34 +3629,6 @@ window.EVENTS = [
   "tags": [
    "auditory",
    "technology"
-  ]
- },
- {
-  "id": "isps-2027",
-  "name": "ISPS 2027",
-  "series": [
-   "International Symposium on Performance Science"
-  ],
-  "via": [],
-  "start": null,
-  "end": null,
-  "location": "Rio de Janeiro, Brazil",
-  "format": "not stated",
-  "regions": [
-   "Latin America"
-  ],
-  "url": "https://performancescience.org/conference/isps-2027/",
-  "deadlines": [
-   {
-    "type": "call_opens",
-    "note": "page says call for papers and registration details will be posted in September 2026 (not yet visible as of fetch)"
-   }
-  ],
-  "status": "announced",
-  "verified": true,
-  "tags": [
-   "cognition",
-   "performance"
   ]
  },
  {

@@ -654,7 +654,7 @@
   location: Online
   format: online
   url: https://www.amsmusicology.org/calendar/2026-ams-annual-meeting-online/
-  status: ongoing
+  status: past
   verified: true
   source: https://www.amsmusicology.org/events-calendar/?ical=1
   checked: '2026-11-10'
@@ -668,7 +668,7 @@
   end: '2026-11-18'
   location: Rome (DHI Rome)
   url: https://www.musicology.org/events/comparative-perspectives-on-genetic-criticism-in-music/
-  status: ongoing
+  status: past
   verified: true
   source: https://www.musicology.org/events/?ical=1
   checked: '2026-11-10'
@@ -686,7 +686,7 @@
   - type: deadline
     date: '2026-09-12'
     note: 'Deadline: Saturday, September 12, 2026'
-  status: upcoming
+  status: past
   verified: true
   source: https://societymusictheory.org/events
   checked: '2026-11-10'
@@ -703,7 +703,7 @@
   end: '2026-11-19'
   location: San Diego, CA
   url: https://apcsociety.org/
-  status: upcoming
+  status: past
   verified: true
   source: https://apcsociety.org/
   checked: '2026-11-10'
@@ -723,7 +723,7 @@
   - type: other
     date: '2026-06-15'
     note: Call for papers extended until June 15, 2026
-  status: upcoming
+  status: past
   verified: true
   source: https://societymusictheory.org/events
   checked: '2026-11-10'
@@ -742,7 +742,7 @@
   - type: deadline
     date: '2026-10-23'
     note: 'Deadline: Friday, October 23, 2026'
-  status: upcoming
+  status: past
   verified: true
   source: https://societymusictheory.org/events
   checked: '2026-11-10'
@@ -761,7 +761,7 @@
   location: Online (via Zoom)
   format: online
   url: http://ictmd.org/ictmd-dialogues-2026-programme-and-registration
-  status: upcoming
+  status: past
   verified: true
   source: https://ictmusic.org/events
   checked: '2026-11-10'
@@ -774,7 +774,7 @@
   end: '2026-12-01'
   location: Library of Congress, Washington, DC
   url: https://www.amsmusicology.org/calendar/john-adamss-on-the-transmigration-of-souls-and-9-11-memorialization/
-  status: upcoming
+  status: past
   verified: true
   source: https://www.amsmusicology.org/events-calendar/?ical=1
   checked: '2026-11-10'
@@ -787,7 +787,7 @@
   end: '2026-12-04'
   location: Vienna
   url: https://www.musicology.org/events/musikgeschichte-in-bildern-2-0-2/
-  status: upcoming
+  status: past
   verified: true
   source: https://www.musicology.org/events/?ical=1
   checked: '2026-11-10'
@@ -805,7 +805,7 @@
   - type: deadline
     date: '2026-10-26'
     note: 'Deadline: Monday, October 26, 2026'
-  status: upcoming
+  status: past
   verified: true
   source: https://societymusictheory.org/events
   checked: '2026-11-10'
@@ -826,7 +826,7 @@
     date: '2026-05-06'
   - type: notification
     date: '2026-05-29'
-  status: upcoming
+  status: past
   verified: false
   source: https://sempre.org.uk/conference/amps-apscom-2026-conference/
   checked: '2026-11-10'
@@ -843,7 +843,7 @@
   end: '2026-12-10'
   location: NY
   url: https://www.amsmusicology.org/calendar/filling-up-toolkit/
-  status: upcoming
+  status: past
   verified: true
   source: https://www.amsmusicology.org/events-calendar/?ical=1
   checked: '2026-11-10'
@@ -867,7 +867,7 @@
       report of 6 Nov likely confused with the submission-opens date of 6 Oct
   - type: notification
     date: '2026-11-18'
-  status: upcoming
+  status: past
   verified: true
   source: https://www.qmul.ac.uk/dmrn/dmrn21/
   checked: '2026-11-10'
@@ -882,7 +882,7 @@
   end: '2026-12-12'
   location: New York University, 20 Cooper Square, Floor 3, New York, NY, 10003, United States
   url: https://www.amsmusicology.org/calendar/2026-music-leadership-forum/
-  status: upcoming
+  status: past
   verified: true
   source: https://www.amsmusicology.org/events-calendar/?ical=1
   checked: '2026-11-10'
@@ -896,7 +896,7 @@
   location: Baltimore, Maryland, USA (Baltimore Marriott Waterfront, per search snippets)
   format: in-person
   url: https://acousticalsociety.org/asa-meetings/
-  status: upcoming
+  status: ongoing
   verified: false
   source: third-party listing only (showsbee.com)
   checked: '2026-11-10'
@@ -923,17 +923,18 @@
     date: '2026-11-06'
     note: 'Bursary application deadline: November 6, 2026 (Digital Scholar bursaries for early-career researchers)'
   - type: deadline
-    date: '2026-11-13'
-    note: 'Deadline for the final revised paper: November 13, 2026'
+    date: '2026-11-19'
+    note: 'Deadline for the final revised paper: November 19, 2026'
   - type: registration
-    date: '2026-11-30'
+    date: '2026-12-07'
+    note: Accepted-author registration
   - type: other
     date: null
     note: 'Final programme published: December 2026'
   status: upcoming
   verified: true
   source: https://2027.computational-humanities-research.org/cfp/
-  checked: '2026-11-10'
+  checked: '2026-12-15'
 - id: bfe-rma-students-2027
   series:
   - rma
@@ -1003,6 +1004,41 @@
   source: https://www.musicology.org/events/?ical=1
   checked: '2026-11-10'
   notes: Dates from IMS iCal; full name and location from IMS events page (survey agent).
+- id: smers-2027
+  series:
+  - user-submissions
+  name: Suncoast Music Education Research Symposium XVI
+  type: symposium
+  start: '2027-02-03'
+  end: '2027-02-06'
+  location: University of South Florida, Tampa, FL, USA (+ livestream)
+  format: hybrid
+  url: https://www.usf.edu/arts/music/research/center-for-music-education-research/suncoast-music-education-research-symposium/smers-xvi.aspx
+  deadlines:
+  - type: abstract
+    date: '2026-11-02'
+  verified: true
+  source: https://www.usf.edu/arts/music/research/center-for-music-education-research/suncoast-music-education-research-symposium/smers-xvi.aspx
+  checked: '2026-12-15'
+  tags:
+  - education
+  status: upcoming
+- id: ams-greater-new-york-chapter-2027
+  series:
+  - ams
+  name: AMS Greater New York Chapter Meeting
+  type: conference
+  start: '2027-02-13'
+  end: '2027-02-13'
+  location: Online
+  url: https://www.amsmusicology.org/calendar/ams-greater-new-york-chapter-meeting-6/
+  verified: true
+  source: https://www.amsmusicology.org/events-calendar/?ical=1
+  checked: '2026-12-15'
+  status: upcoming
+  format: online
+  tags:
+  - musicology
 - id: 2027-indiana-university-33rd-annual-symp
   series:
   - smt-events
@@ -1041,6 +1077,20 @@
   checked: '2026-11-10'
   tags:
   - theory
+- id: ams-southeast-chapter-2027
+  series:
+  - ams
+  name: AMS Southeast Chapter Meeting
+  type: conference
+  start: '2027-02-20'
+  end: '2027-02-20'
+  location: Clemson University, South Carolina, USA
+  format: in-person
+  url: https://www.amsmusicology.org/calendar/ams-southeast-chapter-meeting-4/
+  verified: true
+  source: https://www.amsmusicology.org/calendar/ams-southeast-chapter-meeting-4/
+  checked: '2026-12-15'
+  status: upcoming
 - id: call-for-papers-14th-annual-gamut-studen-2027
   series:
   - smt-events
@@ -1155,6 +1205,41 @@
   tags:
   - theory
   end: '2027-03-06'
+- id: university-of-toronto-music-graduate-con-2027
+  series:
+  - smt-events
+  name: University of Toronto Music Graduate Conference
+  type: conference
+  start: '2027-03-06'
+  location: Edward Johnson Building (Faculty of Music) at the University of Toronto
+  format: in-person
+  url: https://societymusictheory.org/events/university-toronto-music-graduate-conference-2027
+  deadlines:
+  - type: deadline
+    date: '2027-01-10'
+    note: 'Deadline: Sunday, January 10, 2027'
+  verified: true
+  source: https://societymusictheory.org/events
+  checked: '2026-12-15'
+  status: upcoming
+  end: '2027-03-07'
+- id: northeast-conference-of-music-theorists-2027
+  series:
+  - smt-events
+  name: Northeast Conference of Music Theorists
+  type: conference
+  start: '2027-03-12'
+  location: Mansfield, Connecticut (UConn)
+  url: https://societymusictheory.org/events/northeast-conference-music-theorists-2027
+  deadlines:
+  - type: deadline
+    date: '2027-01-15'
+    note: 'Deadline: Friday, January 15, 2027'
+  verified: true
+  source: https://societymusictheory.org/events
+  checked: '2026-12-15'
+  status: upcoming
+  region: North America
 - id: north-american-conference-on-video-game-2027
   series:
   - smt-events
@@ -1176,6 +1261,22 @@
   tags:
   - musicology
   - theory
+- id: sharjah-music-symposium-making-music-wit-2027
+  series:
+  - smt-events
+  name: 'Sharjah Music Symposium: Making Music with/in the Global South'
+  type: conference
+  start: '2027-03-13'
+  location: Sharjah, UAE
+  url: https://societymusictheory.org/events/sharjah-music-symposium-making-music-global-south-2027
+  deadlines:
+  - type: deadline
+    date: '2027-01-10'
+    note: 'Deadline: Sunday, January 10, 2027'
+  verified: true
+  source: https://societymusictheory.org/events
+  checked: '2026-12-15'
+  status: upcoming
 - id: joint-conference-of-the-south-central-so-2027
   series:
   - smt-events
@@ -1202,6 +1303,7 @@
   start: '2027-03-20'
   end: '2027-03-21'
   location: The Graduate Center, CUNY
+  region: North America
   url: https://societymusictheory.org/index%2Ephp/events/30th-annual-graduate-students-music-gsim-conference-cuny-graduate-center-2027
   deadlines:
   - type: deadline
@@ -1226,10 +1328,27 @@
   status: upcoming
   verified: true
   source: https://societymusictheory.org/events
-  checked: '2026-11-10'
+  checked: '2026-12-15'
   tags:
   - computational
   - technology
+  end: '2027-04-02'
+- id: institutional-resonances-2027-columbia-c
+  series:
+  - smt-events
+  name: 'Institutional Resonances: 2027 Columbia Current Musicology Student Conference'
+  type: conference
+  start: '2027-04-02'
+  end: '2027-04-03'
+  url: https://societymusictheory.org/events/institutional-resonances-2026
+  deadlines:
+  - type: deadline
+    date: '2027-01-03'
+    note: 'Deadline: Sunday, January 3, 2027'
+  verified: true
+  source: https://societymusictheory.org/events
+  checked: '2026-12-15'
+  status: upcoming
 - id: music-theory-society-of-new-york-state-a-2027
   series:
   - smt-events
@@ -1245,9 +1364,10 @@
   status: upcoming
   verified: true
   source: https://societymusictheory.org/events
-  checked: '2026-11-10'
+  checked: '2026-12-15'
   tags:
   - theory
+  end: '2027-04-04'
 - id: workshop-in-preparation-for-a-special-is-2027
   series:
   - smt-events
@@ -1268,6 +1388,24 @@
   checked: '2026-11-10'
   tags:
   - musicology
+- id: bfe-spring-symposium-2027
+  series:
+  - user-submissions
+  name: BFE Spring Symposium 2027 (British Forum for Ethnomusicology)
+  type: symposium
+  start: '2027-04-09'
+  end: '2027-04-09'
+  location: Bath Spa University, UK
+  url: https://bfe.org.uk/conf/bfe-2027-spring-symposium-bath-spa-university
+  deadlines:
+  - type: abstract
+    date: '2026-12-18'
+  verified: true
+  source: https://bfe.org.uk/conf/bfe-2027-spring-symposium-bath-spa-university
+  checked: '2026-12-15'
+  tags:
+  - ethnomusicology
+  status: upcoming
 - id: aawm-2027-symposium
   series:
   - aawm
@@ -1326,9 +1464,12 @@
   location: Ghent, Belgium
   url: https://orpheusinstituut.be/en/news-and-events/tenor2027
   verified: true
-  source: https://www.tenor-conference.org/
-  checked: '2026-11-10'
+  source: https://orpheusinstituut.be/en/news-and-events/tenor2027
+  checked: '2026-12-15'
   status: upcoming
+  deadlines:
+  - type: registration
+    date: '2027-04-04'
 - id: rma-2027
   series:
   - rma
@@ -1360,15 +1501,51 @@
   url: https://music.fsu.edu/c21mp/
   deadlines:
   - type: abstract
-    date: '2026-07-21'
+    date: '2026-07-07'
   status: upcoming
   verified: true
   source: https://www.musicperception.org/events
-  checked: '2026-11-10'
+  checked: '2026-12-15'
   tags:
   - cognition
   - performance
   - technology
+- id: icassp-2027
+  series:
+  - user-submissions
+  name: ICASSP 2027 (IEEE International Conference on Acoustics, Speech, and Signal Processing)
+  type: conference
+  start: '2027-05-16'
+  end: '2027-05-21'
+  location: Toronto, Canada
+  url: https://2027.ieeeicassp.org/
+  verified: true
+  source: https://2027.ieeeicassp.org/
+  checked: '2026-12-15'
+  tags:
+  - technology
+  - auditory
+  status: upcoming
+- id: mhri-2027
+  series:
+  - user-submissions
+  name: MHRI 5th Annual Conference (Music and Health Research Institute)
+  type: conference
+  start: '2027-05-17'
+  end: '2027-05-20'
+  location: University of Ottawa, Canada
+  url: https://www.uottawa.ca/research-innovation/events-all/music-health/fifth-conference
+  deadlines:
+  - type: abstract
+    date: '2026-11-30'
+  - type: notification
+    date: '2027-01-15'
+  verified: true
+  source: https://www.uottawa.ca/research-innovation/events-all/music-health/fifth-conference
+  checked: '2026-12-15'
+  tags:
+  - health
+  status: upcoming
 - id: music-and-the-moving-image-conference-xx-2027
   series:
   - smpc-events
@@ -1440,18 +1617,16 @@
   format: hybrid
   url: https://www.qmu.ac.uk/news-and-events/events-listing/musical-care-international-conference
   deadlines:
-  - type: call_opens
-    note: page says call for contributions 23 Oct 2026, described as already passed; ambiguous whether this is opening
-      or closing date
+  - type: abstract
+    date: '2026-10-23'
   - type: early_registration
     date: '2027-02-26'
     note: early bird; booking link not yet live
   status: upcoming
   verified: true
   source: https://www.qmu.ac.uk/news-and-events/events-listing/musical-care-international-conference
-  checked: '2026-11-10'
-  notes: 'Dialogue-based sessions; in-person or online contributions. Changes: location detailed; 23 Oct 2026 call
-    date added as ambiguous note'
+  checked: '2026-12-15'
+  notes: Dialogue-based sessions; in-person or online contributions.
 - id: acoustics27-2027
   series:
   - acoustics27
@@ -1497,6 +1672,26 @@
   checked: '2026-11-10'
   notes: 'Summer school in Ghent 18-20 June. No explicit format statement. Changes: none (deadlines added)'
   format: in-person
+- id: iccc-2027
+  series:
+  - iccc
+  name: ICCC'27 (18th International Conference on Computational Creativity)
+  type: conference
+  start: '2027-06-21'
+  end: '2027-06-25'
+  location: San José, CA, USA
+  url: https://computationalcreativity.net/iccc27/
+  deadlines:
+  - type: abstract
+    date: '2027-02-22'
+  - type: paper
+    date: '2027-03-01'
+  - type: notification
+    date: '2027-04-21'
+  verified: true
+  source: https://computationalcreativity.net/iccc27/
+  checked: '2026-12-15'
+  status: upcoming
 - id: nime-2027
   series:
   - nime
@@ -1517,6 +1712,22 @@
     (dates still unpublished); theme and chairs found'
   start: '2027-06-21'
   end: '2027-06-25'
+- id: nmtc-2027
+  series:
+  - user-submissions
+  name: 12th Nordic Music Therapy Conference (NMTC 2027)
+  type: conference
+  start: '2027-06-23'
+  end: '2027-06-26'
+  location: Hveragerði, Iceland
+  url: https://nmtc2027.is/
+  verified: true
+  source: https://nmtc2027.is/
+  checked: '2026-12-15'
+  tags:
+  - health
+  region: Europe
+  status: upcoming
 - id: icmc-2027
   series:
   - icmc
@@ -1533,6 +1744,18 @@
   checked: '2026-11-16'
   status: upcoming
   url: https://icmc2027-taiwan.pages.dev/
+- id: sma-2027
+  series:
+  - sma
+  name: SMA Annual Meeting 2027
+  type: conference
+  start: '2027-07-05'
+  end: '2027-07-07'
+  location: Cardiff University
+  verified: true
+  source: https://www.sma.ac.uk/events/forthcoming/
+  checked: '2026-12-15'
+  status: upcoming
 - id: ims-2027
   series:
   - ims
@@ -1552,6 +1775,26 @@
   checked: '2026-11-10'
   tags:
   - musicology
+- id: sysmus-2027
+  series:
+  - sysmus
+  name: SysMus27 (20th International Conference of Students of Systematic Musicology)
+  type: conference
+  start: '2027-08-12'
+  end: '2027-08-14'
+  location: University of Helsinki, Finland
+  url: https://www.helsinki.fi/en/conferences/sysmus27
+  deadlines:
+  - type: abstract
+    date: '2027-02-07'
+  - type: notification
+    date: '2027-03-01'
+  - type: registration
+    date: '2027-07-25'
+  verified: true
+  source: https://www.helsinki.fi/en/conferences/sysmus27/important-dates
+  checked: '2026-12-15'
+  status: upcoming
 - id: icmpc-escom-2027
   series:
   - icmpc
@@ -1569,7 +1812,7 @@
   - type: call_opens
     date: '2026-08-24'
   - type: abstract
-    date: '2026-11-15'
+    date: '2026-11-29'
   - type: notification
     date: null
     note: 'Notification of abstract decisions: mid January 2027'
@@ -1582,8 +1825,21 @@
   status: upcoming
   verified: true
   source: https://www.jyu.fi/en/events/icmpc-escom-2027-conference
-  checked: '2026-11-10'
-  notes: Abstract deadline 15 Nov 2026 confirmed by maintainer (a SEMPRE page said 31 Oct; outdated).
+  checked: '2026-12-15'
+  notes: Abstract deadline extended from 15 to 29 Nov 2026 (musicperception.org/events).
+- id: aimc-2027
+  series:
+  - aimc
+  name: AIMC 2027 (AI Music Creativity Conference)
+  type: conference
+  start: '2027-08-18'
+  end: '2027-08-20'
+  location: Montréal, Canada
+  url: https://2027.aimusiccreativity.org/
+  verified: true
+  source: https://aimusiccreativity.org/
+  checked: '2026-12-15'
+  status: upcoming
 - id: dafx-2027
   series:
   - dafx
@@ -1598,6 +1854,22 @@
   source: https://dafx27.deib.polimi.it/
   checked: '2026-11-10'
   notes: No deadlines listed on the page. Format description on page is generic.
+- id: rma-annual-2027
+  series:
+  - rma
+  name: Royal Musical Association Annual Conference 2027
+  type: conference
+  start: '2027-09-01'
+  end: '2027-09-03'
+  location: University of York, UK
+  url: https://www.rma.ac.uk/2026/11/27/call-for-proposals-royal-musical-association-annual-conference-2027-university-of-york-1-3-september-2027/
+  deadlines:
+  - type: abstract
+    date: '2027-01-31'
+  verified: true
+  source: https://www.rma.ac.uk/2026/11/27/call-for-proposals-royal-musical-association-annual-conference-2027-university-of-york-1-3-september-2027/
+  checked: '2026-12-15'
+  status: upcoming
 - id: ismir-2027
   series:
   - ismir
@@ -1625,6 +1897,49 @@
   source: https://ismir2027.ismir.net
   checked: '2026-11-16'
   notes: Registration opening date not announced.
+- id: dlfm-2027
+  series:
+  - dlfm
+  name: DLfM 2027 (14th International Conference on Digital Libraries for Musicology)
+  type: conference
+  start: '2027-09-11'
+  end: '2027-09-11'
+  location: University of Oxford e-Research Centre, Oxford, UK
+  url: https://dlfm.info/
+  deadlines:
+  - type: call_opens
+    date: '2027-01-22'
+  - type: paper
+    date: '2027-04-09'
+  - type: notification
+    date: '2027-06-04'
+  - type: registration
+    date: '2027-09-03'
+  verified: true
+  source: https://dlfm.info/
+  checked: '2026-12-15'
+  notes: Satellite of ISMIR 2027 (the day after it ends).
+  status: upcoming
+- id: waspaa-2027
+  series:
+  - waspaa
+  name: WASPAA 2027
+  type: conference
+  start: '2027-09-19'
+  end: '2027-09-22'
+  location: Levi, Finland
+  url: https://waspaa.com/
+  deadlines:
+  - type: abstract
+    date: '2027-04-14'
+  - type: paper
+    date: '2027-04-21'
+  - type: notification
+    date: '2027-07-02'
+  verified: true
+  source: https://waspaa.com/
+  checked: '2026-12-15'
+  status: upcoming
 - id: sem-2027
   series:
   - sem
@@ -1643,6 +1958,7 @@
 - id: smt-2027
   series:
   - smt
+  - smt-events
   name: SMT 2027 Annual Meeting (50th)
   type: conference
   start: '2027-11-04'
@@ -1661,6 +1977,19 @@
   verified: true
   source: https://societymusictheory.org/meetings/smt-2027/cfp
   checked: '2026-11-10'
+- id: ams-annual-2027
+  series:
+  - ams
+  name: AMS Annual Meeting 2027 (93rd)
+  type: conference
+  start: '2027-11-11'
+  end: '2027-11-14'
+  location: Hyatt Regency, Seattle, WA, USA
+  url: https://www.amsmusicology.org/events/2027-ams-annual-meeting-seattle-wa/
+  verified: true
+  source: https://www.amsmusicology.org/events/2027-ams-annual-meeting-seattle-wa/
+  checked: '2026-12-15'
+  status: upcoming
 - id: iaspm-2027
   series:
   - iaspm
@@ -1749,9 +2078,8 @@
   status: announced
   verified: true
   source: https://www.rppw.org/
-  checked: '2026-11-10'
-  notes: 'Dates not listed. The 2028 reading is from a single banner sentence summarised by WebFetch; worth a recheck.
-    Changes: year resolved: site banner says next meeting at McMaster in 2028 (not 2027)'
+  checked: '2026-12-15'
+  notes: 'No dates yet. rppw.org (read 2026-12-15): "Next meeting will be at McMaster University, Canada, in 2028".'
 - id: smpc-2026
   series:
   - smpc

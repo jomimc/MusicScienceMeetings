@@ -20,7 +20,8 @@
 #               bluesky          `feed` (profile RSS) -> LLM on posts
 #               manual           no automation possible; human checks
 #   feed      feed URL (ical / rss / bluesky / list_archive index)
-#   url_pattern  {year} placeholder (url_pattern method)
+#   url_pattern  {year} or {yy} placeholder (url_pattern method)
+#   pages     number of pages of a paginated listing (?page=1 ...) to read; default 1
 #   text      preprocessing variant for page methods: v4 (default) | v6 (list
 #             pages with repeated records; adds '---' separators)
 #   cadence   annual | biennial | triennial | irregular | unknown
@@ -36,11 +37,11 @@
   kind: conference_series
   topics: [technology, computational]
   url: https://smcnetwork.org/
-  method: page_follow
+  method: manual
   cadence: annual
-  status: dead
-  notes: smcnetwork.org unreachable since ~Nov 2026 (Wayback copy live 2026-10-19). Use the current edition site (smc26.mbz.hr) until it returns.
-  surveyed: 2026-11-10
+  status: blocked
+  notes: smcnetwork.org answers again (2026-12) but is a JavaScript app with no text for scripts. No 2027 host announced as of 2026-12-15.
+  surveyed: 2026-12-15
 
 - id: smpc
   name: Society for Music Perception and Cognition (biennial meeting)
@@ -105,8 +106,8 @@
   method: page
   cadence: annual
   status: ok
-  notes: Google Sites; single "upcoming" page overwritten per edition.
-  surveyed: 2026-11-10
+  notes: Google Sites; single "upcoming" page overwritten per edition, but late - still showed SysMus26 in 2026-12 when SysMus27 (helsinki.fi) was already open.
+  surveyed: 2026-12-15
 
 - id: sem
   name: Society for Ethnomusicology Annual Meeting
@@ -161,8 +162,9 @@
   method: page
   text: v6
   status: ok
-  notes: Mostly third-party CFPs. v4 text gave off-by-one dates; v6 required.
-  surveyed: 2026-11-10
+  notes: Mostly third-party CFPs. v4 text gave off-by-one dates; v6 required. Paginated (3 pages in 2026-12).
+  pages: 4
+  surveyed: 2026-12-15
 
 - id: ams
   name: American Musicological Society
@@ -346,12 +348,12 @@
   name: Digital Libraries for Musicology
   kind: conference_series
   topics: [mir, musicology]
-  url: https://dlfm.web.ox.ac.uk/
+  url: https://dlfm.info/
   method: page
   cadence: annual
   status: ok
-  notes: CFP pages /{year}-cfp. See dlfm-bsky.
-  surveyed: 2026-11-10
+  notes: Moved from dlfm.web.ox.ac.uk (2026). See dlfm-bsky.
+  surveyed: 2026-12-15
 
 - id: mec
   name: Music Encoding Conference
@@ -495,12 +497,13 @@
   name: International Conference on Computational Creativity
   kind: conference_series
   topics: [computational]
-  url: https://www.computationalcreativity.net/
-  method: manual
+  url: https://computationalcreativity.net/
+  method: url_pattern
   cadence: annual
-  status: blocked
-  notes: 406 to scripts.
-  surveyed: 2026-11-10
+  status: ok
+  notes: Answered 406 to scripts in 2026-11; edition pages readable 2026-12.
+  url_pattern: https://computationalcreativity.net/iccc{yy}/
+  surveyed: 2026-12-15
 
 - id: evolang
   name: Evolution of Language (EvoLang)
@@ -570,12 +573,23 @@
   name: AI Music Creativity Conference
   kind: conference_series
   topics: [computational, technology]
-  url: https://groups.google.com/g/musicalmetacreation
-  method: manual
+  url: https://aimusiccreativity.org/
+  method: page_follow
   cadence: annual
-  status: unknown
-  notes: Seen via musicalmetacreation Google Group (JS-only). Own site not identified.
-  surveyed: 2026-11-10
+  status: ok
+  notes: Home page names the current edition and links its site ({year}.aimusiccreativity.org).
+  surveyed: 2026-12-15
+
+- id: waspaa
+  name: IEEE Workshop on Applications of Signal Processing to Audio and Acoustics
+  kind: conference_series
+  topics: [technology, auditory]
+  url: https://waspaa.com/
+  method: page
+  cadence: biennial
+  status: ok
+  notes: Same URL reused for each edition.
+  surveyed: 2026-12-15
 
 # ------------------------------------------------- aggregators / discovery inputs
 - id: auditory-list

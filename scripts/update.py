@@ -5,22 +5,26 @@ Per source `method` (data/sources.yaml):
   squarespace_json <url>?format=json for names/dates; Haiku on excerpts for location/deadlines
   page             page text -> Haiku list extraction
   page_follow      as page, then each event's own page -> Haiku detail extraction (+1 more_info hop)
-  url_pattern      try {year} = this year and next -> Haiku detail extraction
+  url_pattern      try {year} (or {yy}) = this year and next -> Haiku detail extraction
   rss              feed items about meetings/calls -> their pages -> Haiku detail extraction
   manual / list_archive / bluesky: skipped (manual, or planned for v2)
+A source with `pages: N` is read as `url`, `url`?page=1 ... ?page=N-1.
+After the sources, every upcoming event's own page is re-read too.
 Pages whose cleaned text is unchanged since the last run (data/state.json) are not
 sent to the LLM again. Merging never deletes events; it fills empty fields, updates
-changed dates/deadlines, and never touches events/fields marked `locked`.
+changed dates, applies deadline extensions, and never touches events/fields marked `locked`.
 
 Usage:
-  python3 scripts/update.py [--dry-run] [--force] [--only id1,id2] [--report FILE] [--today YYYY-MM-DD]
+  python3 scripts/update.py [--dry-run] [--force] [--only id1,id2] [--report FILE] [--today YYYY-MM-DD] [--pending REF]
     --dry-run  fetch and diff, but no LLM calls and no file writes
     --force    ignore state.json (re-extract every page)
+    --pending  git ref of an open, unmerged update: start from its finds so they aren't lost
 """
 import argparse
 import hashlib
 import json
 import re
+import subprocess
 import sys
 import urllib.error
 import urllib.request
@@ -38,6 +42,8 @@ from textprep import html_to_text  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (compatible; MusicScienceMeetings updater; +https://github.com/jomimc/MusicScienceMeetings)"
 MAX_FOLLOW = 8          # followed links per source
+MAX_SHIFT = 60          # days; a larger jump in start date is not treated as a reschedule
+MOVED_RE = re.compile(r"(has|have|we've|we|is) (now )?moved to|update your (links|bookmarks)", re.I)
 DATE_RE = re.compile(r"^(20[2-3]\d)-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$")
 CALL_RE = re.compile(r"annual meeting|conference|congress|symposium|workshop|call for (papers|proposals|abstracts)|cfp", re.I)
 
@@ -71,6 +77,8 @@ def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
+            if r.headers.get_content_type() == "application/pdf":
+                return r.status, None, "PDF, not read"
             return r.status, r.read(3_000_000).decode(r.headers.get_content_charset() or "utf-8", "replace"), None
     except urllib.error.HTTPError as e:
         return e.code, None, f"HTTP {e.code}"
@@ -114,6 +122,17 @@ def similar(a, b, threshold=0.3):
     return subset or ta == tb or len(ta & tb) / len(ta | tb) >= threshold
 
 
+def same_name(a, b):
+    """Stricter than similar(): for two dated entries whose dates differ. 'AMS Greater New York
+    Chapter Meeting' and 'AMS Southeast Chapter Meeting' are similar but not the same meeting."""
+    ta, tb = toks(a), toks(b)
+    return bool(ta and tb) and (ta <= tb or tb <= ta or len(ta & tb) / len(ta | tb) >= 0.6)
+
+
+def days_apart(a, b):
+    return abs((date.fromisoformat(a) - date.fromisoformat(b)).days)
+
+
 def norm_url(u):
     if not u:
         return ""
@@ -133,19 +152,52 @@ class Run:
         self.events = yaml.safe_load((ROOT / "data/events.yaml").read_text()) or []
         sp = ROOT / "data/state.json"
         self.state = json.loads(sp.read_text()) if sp.exists() else {"pages": {}}
+        pending = getattr(args, "pending", None)  # scripts/intake.py doesn't set it
+        self.carried = self.carry_over(pending) if pending else []
+        self.visited = set()  # pages read in this run
         self.client = None
         if not args.dry_run:
             import anthropic
             self.client = anthropic.Anthropic()
-        self.log = {"new": [], "changed": [], "conflicts": [], "failed": [], "skipped": [], "unchanged": 0, "sent": 0}
+        self.log = {"new": [], "changed": [], "conflicts": [], "failed": [], "skipped": [], "attention": [],
+                    "unchanged": 0, "sent": 0}
+
+    def carry_over(self, ref):
+        """Add the finds of an unmerged update (git ref) to the data on the current branch.
+        Entries changed on the current branch since that update started are kept as they are."""
+        git = lambda *a: subprocess.run(["git", *a], cwd=ROOT, check=True, capture_output=True, text=True).stdout
+        base = git("merge-base", "HEAD", ref).strip()
+        load = lambda r: {e["id"]: e for e in yaml.safe_load(git("show", f"{r}:data/events.yaml")) or []}
+        old, pending, here = load(base), load(ref), {e["id"]: e for e in self.events}
+        names = []
+        for eid, e in pending.items():
+            if e == old.get(eid):
+                continue
+            if eid not in here and eid not in old:
+                self.events.append(e)
+            elif eid in here and here[eid] == old.get(eid):
+                self.events[self.events.index(here[eid])] = e
+            else:
+                continue  # edited or removed on the current branch: that wins
+            names.append(eid)
+        old_p = json.loads(git("show", f"{base}:data/state.json"))["pages"]
+        for url, v in json.loads(git("show", f"{ref}:data/state.json"))["pages"].items():
+            if self.state["pages"].get(url) == old_p.get(url):
+                self.state["pages"][url] = v
+        return names
 
     # page text with change detection; returns (text or None, changed: bool)
     def page_text(self, url, sid):
+        self.visited.add(norm_url(url))
         code, html, err = fetch(url)
         if err:
             self.log["failed"].append((sid, url, err))
             return None, False
         text = html_to_text(html)
+        if len(text) < 100:
+            self.log["attention"].append((sid, url, f"only {len(text)} characters of text (format change, or needs JavaScript?)"))
+        elif MOVED_RE.search(text[:1500]):
+            self.log["attention"].append((sid, url, "page says the site has moved"))
         h = digest(text)
         old = self.state["pages"].get(url, {}).get("hash")
         self.state["pages"][url] = {"hash": h}
@@ -154,7 +206,7 @@ class Run:
             self.log["unchanged"] += 1
         return text, changed
 
-    def llm(self, kind, text, url, label):
+    def llm(self, kind, text, url, label, state_url=None):
         self.log["sent"] += 1
         if self.args.dry_run:
             return None
@@ -162,6 +214,7 @@ class Run:
         out, err = fn(self.client, text, url, label, self.today)
         if err:
             self.log["failed"].append((label, url, f"LLM: {err}"))
+            self.state["pages"].pop(state_url or url, None)  # not read: try again next run
         return out
 
     # ---------------------------------------------------------- normalisation
@@ -230,7 +283,7 @@ class Run:
         if not changed:
             self.log["unchanged"] += 1
             return []
-        extra = self.llm("list", text, s["url"], s["name"]) or {"events": []}
+        extra = self.llm("list", text, s["url"], s["name"], state_url=url) or {"events": []}
         by_title = {e["name"]: e for e in extra.get("events", [])}
         out = []
         for it in items:
@@ -263,11 +316,16 @@ class Run:
         return c
 
     def m_page(self, s, follow_links=False):
-        text, changed = self.page_text(s["url"], s["id"])
+        sep = "&" if "?" in s["url"] else "?"
+        urls = [s["url"]] + [f"{s['url']}{sep}page={i}" for i in range(1, s.get("pages", 1))]
+        return [c for url in urls for c in self.read_list(s, url, follow_links)]
+
+    def read_list(self, s, url, follow_links):
+        text, changed = self.page_text(url, s["id"])
         if not text or not changed:
             return []
-        out = self.llm("list", text, s["url"], s["name"]) or {"events": []}
-        cands = [self.candidate(x, s["id"], s["url"]) for x in out.get("events", [])]
+        out = self.llm("list", text, url, s["name"]) or {"events": []}
+        cands = [self.candidate(x, s["id"], url) for x in out.get("events", [])]
         if follow_links:
             n = 0
             for c, x in zip(cands, out.get("events", [])):
@@ -288,7 +346,7 @@ class Run:
         year = int(self.today[:4])
         out = []
         for y in (year, year + 1):
-            url = s["url_pattern"].replace("{year}", str(y))
+            url = s["url_pattern"].replace("{year}", str(y)).replace("{yy}", str(y)[2:])
             c = self.follow(url, f"{s['name']} {y}", s["id"])
             if c:
                 c["url"] = url
@@ -328,7 +386,9 @@ class Run:
             lambda e: nu and nu == norm_url(e.get("url")) and same_year(e) and (similar(e["name"], c["name"]) or (c["start"] and c["start"] == e.get("start"))),
             lambda e: c["start"] and ser(e) and e.get("start") == c["start"] and similar(e["name"], c["name"], 0.15),
             lambda e: c["start"] and e.get("start") == c["start"] and similar(e["name"], c["name"]),
-            lambda e: c["start"] and e.get("start") and ser(e) and e["start"][:4] == c["start"][:4] and similar(e["name"], c["name"]),
+            lambda e: c["start"] and e.get("start") and ser(e) and days_apart(e["start"], c["start"]) <= MAX_SHIFT and same_name(e["name"], c["name"]),
+            # listed by another source with a slightly different start
+            lambda e: c["start"] and e.get("start") and days_apart(e["start"], c["start"]) <= 3 and same_name(e["name"], c["name"]),
             # existing entry undated (announced): same series + similar name or a shared distinctive word
             lambda e: ser(e) and not e.get("start") and (similar(e["name"], c["name"]) or toks(e["name"]) & toks(c["name"])),
             lambda e: not c["start"] and ser(e) and similar(e["name"], c["name"], 0.5),
@@ -339,10 +399,11 @@ class Run:
                     return e
         return None
 
-    def merge(self, c):
+    def merge(self, c, e=None):
+        """Merge a candidate into event `e` (its own page was read), or else into the event it matches."""
         if len(c["name"]) < 4 or self.is_past(c):
             return
-        e = self.match(c)
+        e = e or self.match(c)
         if e is None:
             year = (c["start"] or "")[:4]
             src = next((s for s in self.sources if s["id"] == c["series"][0]), {})
@@ -363,7 +424,7 @@ class Run:
         locked = set(e.get("locked") or [])
         changes = []
         old_start = e.get("start")
-        if c["start"] and old_start and abs((date.fromisoformat(c["start"]) - date.fromisoformat(old_start)).days) > 60:
+        if c["start"] and old_start and days_apart(c["start"], old_start) > MAX_SHIFT:
             # a big jump is more likely a wrong match than a reschedule: report, don't apply
             self.log["conflicts"].append((e["id"], e["name"], "start", old_start, c["start"], c["source"]))
             return
@@ -376,9 +437,9 @@ class Run:
                 changes.append((k, None, c[k]))
                 e[k] = c[k]
         if "deadlines" not in locked:
-            # Conservative: deadline labels vary between runs, so existing deadlines are never
-            # changed. Only add dated, not-yet-passed deadlines whose date isn't listed yet;
-            # a different date for a type already present is flagged for review instead.
+            # Conservative: deadline labels vary between runs. Add dated, not-yet-passed deadlines
+            # whose date isn't listed yet. For a type already present, apply a plain extension (one
+            # date on each side, later by at most MAX_SHIFT days); flag anything else for review.
             have_dates = {d.get("date") for d in e.get("deadlines", []) if d.get("date")}
             by_type = {}
             for d in e.get("deadlines", []):
@@ -388,6 +449,13 @@ class Run:
                     continue
                 same = [x for x in by_type.get(d["type"], []) if x.get("date")]
                 if d["type"] not in ("deadline", "other") and same:
+                    new = [x for x in c["deadlines"] if x["type"] == d["type"] and x.get("date")]
+                    if len(same) == len(new) == 1 and same[0]["date"] < d["date"] \
+                            and days_apart(same[0]["date"], d["date"]) <= MAX_SHIFT:
+                        changes.append((f"deadline {d['type']}", same[0]["date"], d["date"]))
+                        same[0]["date"] = d["date"]
+                        have_dates.add(d["date"])
+                        continue
                     self.log["conflicts"].append((e["id"], e["name"], d["type"],
                                                   ", ".join(x["date"] for x in same), d["date"], c["source"]))
                     continue
@@ -404,6 +472,25 @@ class Run:
             self.log["changed"].append((e["id"], e["name"], changes, c["source"]))
 
     # ---------------------------------------------------------------- main
+    def read_event_pages(self):
+        """Re-read the own page of every upcoming event that no source has read in this run."""
+        shared = {norm_url(s.get("url")) for s in self.sources}
+        for e in list(self.events):
+            nu = norm_url(e.get("url"))
+            if not nu or nu in self.visited or nu in shared or e.get("locked") is True:
+                continue
+            if e.get("status") == "past" or (e.get("end") or e.get("start") or "9999") < self.today:
+                continue
+            c = self.follow(e["url"], e["name"], (e.get("series") or ["user-submissions"])[0])
+            if c:
+                self.merge(c, e)
+
+    def check_dead(self):
+        """Sources marked dead are not read, but say so when one answers again."""
+        for s in self.sources:
+            if s.get("status") == "dead" and s.get("url") and not fetch(s["url"])[2]:
+                self.log["attention"].append((s["id"], s["url"], "marked dead, but the site answers again"))
+
     def run(self):
         only = set(self.args.only.split(",")) if self.args.only else None
         for s in self.sources:
@@ -421,6 +508,9 @@ class Run:
                 continue
             for c in cands:
                 self.merge(c)
+        if not only:
+            self.read_event_pages()
+            self.check_dead()
         for e in self.events:  # status from dates, for every event
             s, en = e.get("start"), e.get("end") or e.get("start")
             if s:
@@ -434,6 +524,9 @@ class Run:
 
     def report(self):
         L, g = [f"## Weekly update {self.today}", ""], self.log
+        if self.carried:
+            L += [f"Includes {len(self.carried)} entries carried over from the unmerged update: "
+                  + ", ".join(f"`{i}`" for i in self.carried), ""]
         L += [f"**New ({len(g['new'])})**", ""] + [
             f"- {e['name']} — {e.get('start') or 'dates TBA'}" + (f" — {e['location']}" if e.get("location") else "")
             + (f" — <{e['url']}>" if e.get("url") else "") + f" (`{e['id']}`)" for e in g["new"]] + [""]
@@ -441,7 +534,9 @@ class Run:
         for eid, name, ch, src in g["changed"]:
             L.append(f"- {name} (`{eid}`) — source <{src}>")
             L += [f"  - {k}: {old if old is not None else '∅'} → {new}" for k, old, new in ch]
-        L += ["", f"**Deadline conflicts to check by hand ({len(g['conflicts'])})** — not applied", ""] + [
+        L += ["", f"**Sources needing attention ({len(g['attention'])})**", ""] + [
+            f"- `{a}` {u} — {why}" for a, u, why in g["attention"]]
+        L += ["", f"**Date conflicts to check by hand ({len(g['conflicts'])})** — not applied", ""] + [
             f"- {name} (`{eid}`) {t}: listed {old}, page now says {new} — <{src}>" for eid, name, t, old, new, src in g["conflicts"]]
         L += ["", f"**Failures ({len(g['failed'])})**", ""] + [f"- `{a}` {u or ''} — {err}" for a, u, err in g["failed"]]
         L += ["", f"Pages unchanged since last run (not re-extracted): {g['unchanged']}",
@@ -460,6 +555,7 @@ def main():
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--only")
     ap.add_argument("--report")
+    ap.add_argument("--pending")
     ap.add_argument("--today", default=date.today().isoformat())
     run = Run(ap.parse_args())
     run.run()

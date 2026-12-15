@@ -1,0 +1,6 @@
+# Names (or parts of names, any case) the weekly updater must never add as new events.
+# When you delete an unwanted event from events.yaml, add it here, or it may come back.
+- SWS ISCSS                       # generic multi-topic conference series
+- SWS International Scientific    # same organiser
+- Oxford Seminars in Music Theory # seminar series
+- SMA Zoom Colloqui               # seminar series

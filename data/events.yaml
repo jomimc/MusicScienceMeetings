@@ -1053,11 +1053,12 @@
     note: 'Deadline: Sunday, November 22, 2026'
   status: upcoming
   verified: true
-  source: https://societymusictheory.org/events
-  checked: '2026-11-10'
+  source: https://societymusictheory.org/events/2027-indiana-university-33rd-annual-symposium-research-music-2027
+  checked: '2026-12-15'
   tags:
   - theory
   - musicology
+  end: '2027-02-20'
 - id: music-theory-society-of-the-mid-atlantic-2027
   series:
   - smt-events
@@ -1071,10 +1072,12 @@
   - type: deadline
     date: '2026-10-31'
     note: 'Deadline: Saturday, October 31, 2026'
+  - type: notification
+    date: '2027-01-03'
   status: upcoming
   verified: true
-  source: https://societymusictheory.org/events
-  checked: '2026-11-10'
+  source: https://societymusictheory.org/events/music-theory-society-mid-atlantic-2027
+  checked: '2026-12-15'
   tags:
   - theory
 - id: ams-southeast-chapter-2027
@@ -1106,13 +1109,16 @@
   - type: deadline
     date: '2026-11-30'
     note: 'Call for Papers Extension deadline: Monday, November 30, 2026'
+  - type: paper
+    date: '2027-02-03'
   status: upcoming
   verified: true
-  source: https://societymusictheory.org/events
-  checked: '2026-11-16'
+  source: https://societymusictheory.org/events/call-papers-14th-annual-gamut-student-conference-2027
+  checked: '2026-12-15'
   tags:
   - theory
   - musicology
+  end: '2027-02-20'
 - id: mind-music-and-body-a-cross-disciplinary-2027
   series:
   - smpc-events
@@ -1147,10 +1153,11 @@
     note: 'Deadline: Thursday, October 1, 2026'
   status: upcoming
   verified: true
-  source: https://societymusictheory.org/events
-  checked: '2026-11-10'
+  source: https://societymusictheory.org/events/society-christian-scholarship-music-2027
+  checked: '2026-12-15'
   tags:
   - musicology
+  format: in-person
 - id: at-play-performance-analysis-and-artisti-2027
   series:
   - smpc-events
@@ -1166,8 +1173,8 @@
     date: '2026-09-01'
   status: upcoming
   verified: true
-  source: https://www.musicperception.org/events ; https://societymusictheory.org/events
-  checked: '2026-11-10'
+  source: https://www.colorado.edu/music/At-play
+  checked: '2026-12-15'
   tags:
   - performance
   - theory
@@ -1182,8 +1189,8 @@
   url: https://www.musicology.org/events/imsea2027/
   status: upcoming
   verified: true
-  source: https://www.musicology.org/events/?ical=1
-  checked: '2026-11-10'
+  source: https://www.musicology.org/events/imsea2027/
+  checked: '2026-12-15'
   notes: Dates from IMS iCal; full name and location from IMS events page (survey agent).
 - id: fsu-mts-forum-44th-annual-music-theory-f-2027
   series:
@@ -1236,10 +1243,11 @@
     date: '2027-01-15'
     note: 'Deadline: Friday, January 15, 2027'
   verified: true
-  source: https://societymusictheory.org/events
+  source: https://societymusictheory.org/events/northeast-conference-music-theorists-2027
   checked: '2026-12-15'
   status: upcoming
   region: North America
+  end: '2027-03-13'
 - id: north-american-conference-on-video-game-2027
   series:
   - smt-events
@@ -1254,10 +1262,12 @@
   - type: deadline
     date: '2026-11-02'
     note: 'Deadline: Monday, November 2, 2026'
+  - type: notification
+    date: '2026-12-18'
   status: upcoming
   verified: true
-  source: https://societymusictheory.org/events
-  checked: '2026-11-10'
+  source: https://societymusictheory.org/events/north-american-conference-video-game-music-2027-2027
+  checked: '2026-12-15'
   tags:
   - musicology
   - theory
@@ -1274,9 +1284,10 @@
     date: '2027-01-10'
     note: 'Deadline: Sunday, January 10, 2027'
   verified: true
-  source: https://societymusictheory.org/events
+  source: https://societymusictheory.org/events/sharjah-music-symposium-making-music-global-south-2027
   checked: '2026-12-15'
   status: upcoming
+  end: '2027-03-15'
 - id: joint-conference-of-the-south-central-so-2027
   series:
   - smt-events
@@ -1291,10 +1302,11 @@
     note: 'Deadline: Friday, December 4, 2026'
   status: upcoming
   verified: true
-  source: https://societymusictheory.org/events
-  checked: '2026-11-10'
+  source: https://societymusictheory.org/events/joint-conference-south-central-society-music-theory-and-music-theory-southeast-2027-2027
+  checked: '2026-12-15'
   tags:
   - theory
+  end: '2027-03-20'
 - id: 30th-annual-graduate-students-in-music-g-2027
   series:
   - smt-events
@@ -1333,6 +1345,23 @@
   - computational
   - technology
   end: '2027-04-02'
+- id: henselfest-2027
+  series:
+  - smt-events
+  name: Henselfest
+  type: conference
+  start: '2027-04-01'
+  location: Berkeley, CA
+  url: https://societymusictheory.org/events/henselfest-2027
+  deadlines:
+  - type: deadline
+    date: '2026-11-18'
+    note: 'Deadline: Wednesday, November 18, 2026'
+  verified: true
+  source: https://societymusictheory.org/events/henselfest-2027
+  checked: '2026-12-15'
+  end: '2027-04-03'
+  status: upcoming
 - id: institutional-resonances-2027-columbia-c
   series:
   - smt-events
@@ -1384,8 +1413,8 @@
     note: 'Deadline: Thursday, October 15, 2026'
   status: upcoming
   verified: true
-  source: https://societymusictheory.org/events
-  checked: '2026-11-10'
+  source: https://societymusictheory.org/events/workshop-preparation-special-issue-journal-musicological-research-2027
+  checked: '2026-12-15'
   tags:
   - musicology
 - id: bfe-spring-symposium-2027
@@ -1400,6 +1429,8 @@
   deadlines:
   - type: abstract
     date: '2026-12-18'
+  - type: notification
+    date: '2027-01-18'
   verified: true
   source: https://bfe.org.uk/conf/bfe-2027-spring-symposium-bath-spa-university
   checked: '2026-12-15'
@@ -1409,6 +1440,7 @@
 - id: aawm-2027-symposium
   series:
   - aawm
+  - smt-events
   name: 'AAWM Special Topics Symposium: Colouring Global Voices - Vocal Timbre in World Music Traditions'
   type: symposium
   start: '2027-04-10'
@@ -1433,6 +1465,25 @@
   - ethnomusicology
   - theory
   - timbre
+- id: emo-con-the-sophomore-album-2027
+  series:
+  - smt-events
+  name: 'Emo Con: The Sophomore Album'
+  type: conference
+  start: '2027-04-15'
+  location: Washington University in St. Louis, MO
+  url: https://societymusictheory.org/events/emo-con-sophomore-album-2027
+  deadlines:
+  - type: deadline
+    date: '2027-01-14'
+    note: 'Deadline: Thursday, January 14, 2027'
+  - type: notification
+    date: '2027-02-01'
+  verified: true
+  source: https://societymusictheory.org/events/emo-con-sophomore-album-2027
+  checked: '2026-12-15'
+  end: '2027-04-16'
+  status: upcoming
 - id: sempre-2027
   series:
   - sempre
@@ -1470,6 +1521,23 @@
   deadlines:
   - type: registration
     date: '2027-04-04'
+- id: sound-in-as-theory-means-and-meanings-in-2027
+  series:
+  - smt-events
+  name: 'Sound In/As Theory: Means and Meanings in Motion'
+  type: conference
+  start: '2027-04-22'
+  end: '2027-04-24'
+  location: Eastman School of Music, University of Rochester (NY)
+  url: https://societymusictheory.org/events/sound-theory-means-and-meanings-motion-2027
+  deadlines:
+  - type: deadline
+    date: '2027-01-06'
+    note: 'Deadline: Wednesday, January 6, 2027'
+  verified: true
+  source: https://societymusictheory.org/events?page=1
+  checked: '2026-12-15'
+  status: upcoming
 - id: rma-2027
   series:
   - rma
@@ -1493,6 +1561,7 @@
 - id: music-and-the-extended-mind-a-conference-2027
   series:
   - smpc-events
+  - smt-events
   name: 'Music and the Extended Mind: A Conference on Musical Intelligence in the 21st Century'
   type: conference
   start: '2027-05-05'
@@ -1510,6 +1579,23 @@
   - cognition
   - performance
   - technology
+- id: nova-contemporary-music-meeting-2027-dis
+  series:
+  - smt-events
+  name: 'NOVA Contemporary Music Meeting 2027 – Displaced Sounds: Music and Algorithms'
+  type: conference
+  start: '2027-05-05'
+  location: Mafra (near Lisbon), Portugal
+  url: https://societymusictheory.org/events/nova-contemporary-music-meeting-2027-displaced-sounds-music-and-algorithms-2027
+  deadlines:
+  - type: deadline
+    date: '2026-12-15'
+    note: 'Deadline: Tuesday, December 15, 2026'
+  verified: true
+  source: https://societymusictheory.org/events/nova-contemporary-music-meeting-2027-displaced-sounds-music-and-algorithms-2027
+  checked: '2026-12-15'
+  end: '2027-05-07'
+  status: upcoming
 - id: icassp-2027
   series:
   - user-submissions
@@ -1540,15 +1626,53 @@
     date: '2026-11-30'
   - type: notification
     date: '2027-01-15'
+  - type: registration
+    date: '2027-02-15'
   verified: true
   source: https://www.uottawa.ca/research-innovation/events-all/music-health/fifth-conference
   checked: '2026-12-15'
   tags:
   - health
   status: upcoming
+  format: in-person
+- id: music-theory-midwest-annual-conference-2027
+  series:
+  - smt-events
+  name: Music Theory Midwest Annual Conference
+  type: conference
+  start: '2027-05-20'
+  location: Michigan State University (East Lansing, MI)
+  url: https://societymusictheory.org/events/music-theory-midwest-annual-conerence-2027
+  deadlines:
+  - type: deadline
+    date: '2027-01-31'
+    note: 'Deadline: Sunday, January 31, 2027'
+  verified: true
+  source: https://societymusictheory.org/events/music-theory-midwest-annual-conerence-2027
+  checked: '2026-12-15'
+  end: '2027-05-22'
+  status: upcoming
+- id: world-music-symposium-uwec-2027
+  series:
+  - smt-events
+  name: World Music Symposium @ UWEC
+  type: conference
+  start: '2027-05-20'
+  location: University of Wisconsin-Eau Claire
+  url: https://societymusictheory.org/events/world-music-symposium-uwec-2027
+  deadlines:
+  - type: deadline
+    date: '2026-12-15'
+    note: 'Deadline: Tuesday, December 15, 2026'
+  verified: true
+  source: https://societymusictheory.org/events/world-music-symposium-uwec-2027
+  checked: '2026-12-15'
+  end: '2027-05-21'
+  status: upcoming
 - id: music-and-the-moving-image-conference-xx-2027
   series:
   - smpc-events
+  - smt-events
   name: Music and the Moving Image Conference XXIII
   type: conference
   start: '2027-05-21'
@@ -1561,6 +1685,23 @@
   verified: true
   source: https://www.musicperception.org/events
   checked: '2026-11-16'
+  status: upcoming
+- id: polystylism-in-music-and-the-arts-2027
+  series:
+  - smt-events
+  name: Polystylism in Music and the Arts
+  type: conference
+  start: '2027-05-27'
+  location: Novi Sad, Serbia
+  url: https://societymusictheory.org/events/polystylism-music-and-arts-2027
+  deadlines:
+  - type: deadline
+    date: '2027-01-15'
+    note: 'Deadline: Friday, January 15, 2027'
+  verified: true
+  source: https://societymusictheory.org/events/polystylism-music-and-arts-2027
+  checked: '2026-12-15'
+  end: '2027-05-29'
   status: upcoming
 - id: the-neurosciences-and-music-ix
   series:
@@ -1575,6 +1716,43 @@
   end: '2027-05-30'
   location: Tokyo, Japan
   format: hybrid
+  status: upcoming
+- id: third-international-symposium-on-musical-2027
+  series:
+  - smt-events
+  name: Third International Symposium on Musical Topics and Topic Theory
+  type: conference
+  start: '2027-05-27'
+  location: University of Northern Colorado Campus
+  url: https://societymusictheory.org/events/third-international-symposium-musical-topics-and-topic-theory-2027
+  deadlines:
+  - type: deadline
+    date: '2026-11-23'
+    note: 'Deadline: Monday, November 23, 2026'
+  verified: true
+  source: https://societymusictheory.org/events/third-international-symposium-musical-topics-and-topic-theory-2027
+  checked: '2026-12-15'
+  end: '2027-05-29'
+  format: in-person
+  status: upcoming
+- id: teaching-composition-a-symposium-on-musi-2027
+  series:
+  - smt-events
+  name: 'Teaching Composition: A Symposium on Music Composition Pedagogy'
+  type: conference
+  start: '2027-06-03'
+  location: University of Utah, Salt Lake City, UT
+  url: https://societymusictheory.org/events/teaching-composition-symposium-music-composition-pedagogy-2027
+  deadlines:
+  - type: deadline
+    date: '2026-11-30'
+    note: 'Deadline: Monday, November 30, 2026'
+  - type: notification
+    date: '2026-12-20'
+  verified: true
+  source: https://societymusictheory.org/events/teaching-composition-symposium-music-composition-pedagogy-2027
+  checked: '2026-12-15'
+  end: '2027-06-05'
   status: upcoming
 - id: mec-2027
   series:
@@ -1728,6 +1906,29 @@
   - health
   region: Europe
   status: upcoming
+  deadlines:
+  - type: early_registration
+    date: '2027-02-20'
+  - type: registration
+    date: '2027-06-18'
+- id: north-american-british-music-studies-onl-2027
+  series:
+  - smt-events
+  name: 'North American British Music Studies Online Symposium: Music and Knowledge/Science/Technology'
+  type: conference
+  start: '2027-06-24'
+  end: '2027-06-25'
+  location: Zoom
+  format: online
+  url: https://societymusictheory.org/events/north-american-british-music-studies-online-symposium-music-and-knowledge-science-technology
+  deadlines:
+  - type: deadline
+    date: '2026-11-30'
+    note: 'Deadline: Monday, November 30, 2026'
+  verified: true
+  source: https://societymusictheory.org/events?page=1
+  checked: '2026-12-15'
+  status: upcoming
 - id: icmc-2027
   series:
   - icmc
@@ -1756,6 +1957,44 @@
   source: https://www.sma.ac.uk/events/forthcoming/
   checked: '2026-12-15'
   status: upcoming
+- id: 14-biennial-conference-on-music-since-19-2027
+  series:
+  - smt-events
+  name: 14 Biennial Conference on Music Since 1900
+  type: conference
+  start: '2027-07-07'
+  end: '2027-07-09'
+  location: Melbourne, Australia
+  url: https://societymusictheory.org/events/14-biennial-conference-music-1900-2027
+  deadlines:
+  - type: deadline
+    date: '2026-10-18'
+    note: 'Deadline: Sunday, October 18, 2026'
+  verified: true
+  source: https://societymusictheory.org/events?page=1
+  checked: '2026-12-15'
+  status: upcoming
+- id: eighth-performance-studies-international-2027
+  series:
+  - smt-events
+  name: Eighth Performance Studies International Conference
+  type: conference
+  start: '2027-07-15'
+  end: '2027-07-18'
+  location: School of Music, University of Leeds, UK
+  format: hybrid
+  url: https://societymusictheory.org/events/eighth-performance-studies-international-conference-2027
+  deadlines:
+  - type: deadline
+    date: '2026-09-14'
+    note: 'Deadline: Monday, September 14, 2026'
+  - type: notification
+    date: null
+    note: January 2027
+  verified: true
+  source: https://societymusictheory.org/events/eighth-performance-studies-international-conference-2027
+  checked: '2026-12-15'
+  status: upcoming
 - id: ims-2027
   series:
   - ims
@@ -1775,6 +2014,25 @@
   checked: '2026-11-10'
   tags:
   - musicology
+- id: ijcai-2027-special-track-on-ai-the-arts
+  series:
+  - smt-events
+  name: IJCAI 2027 Special Track on AI, the Arts and Creativity
+  type: conference
+  start: '2027-08-07'
+  location: Kyoto, Japan
+  url: https://societymusictheory.org/events/ijcai-2027-special-track-ai-arts-and-creativity-2027
+  deadlines:
+  - type: deadline
+    date: '2027-01-11'
+    note: 'Deadline: Monday, January 11, 2027'
+  - type: notification
+    date: '2027-04-21'
+  verified: true
+  source: https://societymusictheory.org/events/ijcai-2027-special-track-ai-arts-and-creativity-2027
+  checked: '2026-12-15'
+  end: '2027-08-13'
+  status: upcoming
 - id: sysmus-2027
   series:
   - sysmus
@@ -1837,9 +2095,23 @@
   location: Montréal, Canada
   url: https://2027.aimusiccreativity.org/
   verified: true
-  source: https://aimusiccreativity.org/
+  source: https://2027.aimusiccreativity.org/
   checked: '2026-12-15'
   status: upcoming
+  deadlines:
+  - type: abstract
+    date: '2027-02-21'
+  - type: paper
+    date: '2027-02-28'
+  - type: notification
+    date: '2027-05-03'
+  - type: other
+    date: '2027-06-07'
+    note: Camera-ready deadline
+  - type: early_registration
+    date: '2027-07-02'
+  - type: registration
+    date: '2027-08-08'
 - id: dafx-2027
   series:
   - dafx
@@ -1852,7 +2124,7 @@
   status: upcoming
   verified: true
   source: https://dafx27.deib.polimi.it/
-  checked: '2026-11-10'
+  checked: '2026-12-15'
   notes: No deadlines listed on the page. Format description on page is generic.
 - id: rma-annual-2027
   series:
@@ -1915,6 +2187,13 @@
     date: '2027-06-04'
   - type: registration
     date: '2027-09-03'
+  - type: other
+    date: '2027-06-25'
+    note: 'Revised full and short papers and poster abstracts due: June 25, 2027'
+  - type: other
+    date: '2027-07-22'
+    note: 'Registration and payment due for at least one presenting author per accepted full or short paper: July
+      22, 2027'
   verified: true
   source: https://dlfm.info/
   checked: '2026-12-15'
@@ -1936,6 +2215,9 @@
     date: '2027-04-21'
   - type: notification
     date: '2027-07-02'
+  - type: other
+    date: '2027-07-16'
+    note: 'Camera ready deadline: July 16, 2027'
   verified: true
   source: https://waspaa.com/
   checked: '2026-12-15'
@@ -1975,8 +2257,8 @@
     note: Notifications of the Program Committee's decisions will be sent in early June.
   status: upcoming
   verified: true
-  source: https://societymusictheory.org/meetings/smt-2027/cfp
-  checked: '2026-11-10'
+  source: https://societymusictheory.org/events?page=2
+  checked: '2026-12-15'
 - id: ams-annual-2027
   series:
   - ams

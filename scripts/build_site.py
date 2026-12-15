@@ -26,7 +26,7 @@ REGIONS = [
     ("Latin America", r"Brazil|Chile|Argentina|Mexico|Colombia|Peru|Uruguay|Rio de Janeiro|Santiago|Sergipe"),
     ("Asia", r"Japan|Tokyo|Fukuoka|Kyoto|Korea|Seoul|China|Shanghai|Beijing|Hong Kong|Taiwan|\bIndia\b|Singapore"),
     ("Oceania", r"Australia|New Zealand|\bNZ\b|Wellington|Sydney|Melbourne|Surfers Paradise"),
-    ("North America", r"\b(MD|NY|IN|IL|CA|WI|DC|VA|GA|CT|MA|TX|FL|CO)\b|United States|USA|Canada|Montr[ée]al|"
+    ("North America", r"\b(MD|NY|IN|IL|CA|WI|DC|VA|GA|CT|MA|TX|FL|CO|MI|MO|UT)\b|United States|USA|Canada|Wisconsin|Montr[ée]al|"
                       r"Toronto|Hamilton|Colorado|Florida|Texas|Baltimore|Boston|Yale|Hofstra|Virginia|Bard College"),
     ("Europe", r"\bUK\b|United Kingdom|London|Manchester|Durham|Oxford|Cambridge, UK|Edinburgh|Belfast|Dublin|"
                r"Ireland|France|Paris|Bordeaux|Germany|Berlin|Hamburg|Jena|W[üu]rzburg|Bielefeld|Italy|Rome|"

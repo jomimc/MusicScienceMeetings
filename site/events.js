@@ -1558,7 +1558,7 @@ window.EVENTS = [
    "SMT events listing (community-submitted)"
   ],
   "start": "2027-02-19",
-  "end": null,
+  "end": "2027-02-20",
   "location": "Bloomington, IN",
   "format": "not stated",
   "regions": [
@@ -1599,6 +1599,10 @@ window.EVENTS = [
     "type": "deadline",
     "date": "2026-10-31",
     "note": "Deadline: Saturday, October 31, 2026"
+   },
+   {
+    "type": "notification",
+    "date": "2027-01-03"
    }
   ],
   "status": "upcoming",
@@ -1637,7 +1641,7 @@ window.EVENTS = [
    "SMT events listing (community-submitted)"
   ],
   "start": "2027-02-20",
-  "end": null,
+  "end": "2027-02-20",
   "location": "University of North Texas - University Union Building",
   "format": "not stated",
   "regions": [
@@ -1654,6 +1658,10 @@ window.EVENTS = [
     "type": "deadline",
     "date": "2026-11-30",
     "note": "Call for Papers Extension deadline: Monday, November 30, 2026"
+   },
+   {
+    "type": "paper",
+    "date": "2027-02-03"
    }
   ],
   "status": "upcoming",
@@ -1701,7 +1709,7 @@ window.EVENTS = [
   "start": "2027-03-04",
   "end": "2027-03-06",
   "location": "Yale Institute of Sacred Music in New Haven, CT",
-  "format": "not stated",
+  "format": "in-person",
   "regions": [
    "North America"
   ],
@@ -1834,7 +1842,7 @@ window.EVENTS = [
    "SMT events listing (community-submitted)"
   ],
   "start": "2027-03-12",
-  "end": null,
+  "end": "2027-03-13",
   "location": "Mansfield, Connecticut (UConn)",
   "format": "not stated",
   "regions": [
@@ -1874,6 +1882,10 @@ window.EVENTS = [
     "type": "deadline",
     "date": "2026-11-02",
     "note": "Deadline: Monday, November 2, 2026"
+   },
+   {
+    "type": "notification",
+    "date": "2026-12-18"
    }
   ],
   "status": "upcoming",
@@ -1891,7 +1903,7 @@ window.EVENTS = [
    "SMT events listing (community-submitted)"
   ],
   "start": "2027-03-13",
-  "end": null,
+  "end": "2027-03-15",
   "location": "Sharjah, UAE",
   "format": "not stated",
   "regions": [
@@ -1919,7 +1931,7 @@ window.EVENTS = [
    "SMT events listing (community-submitted)"
   ],
   "start": "2027-03-19",
-  "end": null,
+  "end": "2027-03-20",
   "location": "Georgia State University (Atlanta, GA)",
   "format": "not stated",
   "regions": [
@@ -1994,6 +2006,34 @@ window.EVENTS = [
   "tags": [
    "computational",
    "technology"
+  ]
+ },
+ {
+  "id": "henselfest-2027",
+  "name": "Henselfest",
+  "series": [],
+  "via": [
+   "SMT events listing (community-submitted)"
+  ],
+  "start": "2027-04-01",
+  "end": "2027-04-03",
+  "location": "Berkeley, CA",
+  "format": "not stated",
+  "regions": [
+   "North America"
+  ],
+  "url": "https://societymusictheory.org/events/henselfest-2027",
+  "deadlines": [
+   {
+    "type": "deadline",
+    "date": "2026-11-18",
+    "note": "Deadline: Wednesday, November 18, 2026"
+   }
+  ],
+  "status": "upcoming",
+  "verified": true,
+  "tags": [
+   "theory"
   ]
  },
  {
@@ -2099,6 +2139,10 @@ window.EVENTS = [
    {
     "type": "abstract",
     "date": "2026-12-18"
+   },
+   {
+    "type": "notification",
+    "date": "2027-01-18"
    }
   ],
   "status": "upcoming",
@@ -2113,7 +2157,9 @@ window.EVENTS = [
   "series": [
    "Analytical Approaches to World Music"
   ],
-  "via": [],
+  "via": [
+   "SMT events listing (community-submitted)"
+  ],
   "start": "2027-04-10",
   "end": "2027-04-11",
   "location": "Online (hosted by AAWM journal and Centre for Swedish Folk Music and Jazz Research, Sweden)",
@@ -2139,6 +2185,38 @@ window.EVENTS = [
    "ethnomusicology",
    "theory",
    "timbre"
+  ]
+ },
+ {
+  "id": "emo-con-the-sophomore-album-2027",
+  "name": "Emo Con: The Sophomore Album",
+  "series": [],
+  "via": [
+   "SMT events listing (community-submitted)"
+  ],
+  "start": "2027-04-15",
+  "end": "2027-04-16",
+  "location": "Washington University in St. Louis, MO",
+  "format": "not stated",
+  "regions": [
+   "North America"
+  ],
+  "url": "https://societymusictheory.org/events/emo-con-sophomore-album-2027",
+  "deadlines": [
+   {
+    "type": "deadline",
+    "date": "2027-01-14",
+    "note": "Deadline: Thursday, January 14, 2027"
+   },
+   {
+    "type": "notification",
+    "date": "2027-02-01"
+   }
+  ],
+  "status": "upcoming",
+  "verified": true,
+  "tags": [
+   "theory"
   ]
  },
  {
@@ -2198,6 +2276,34 @@ window.EVENTS = [
   ]
  },
  {
+  "id": "sound-in-as-theory-means-and-meanings-in-2027",
+  "name": "Sound In/As Theory: Means and Meanings in Motion",
+  "series": [],
+  "via": [
+   "SMT events listing (community-submitted)"
+  ],
+  "start": "2027-04-22",
+  "end": "2027-04-24",
+  "location": "Eastman School of Music, University of Rochester (NY)",
+  "format": "not stated",
+  "regions": [
+   "North America"
+  ],
+  "url": "https://societymusictheory.org/events/sound-theory-means-and-meanings-motion-2027",
+  "deadlines": [
+   {
+    "type": "deadline",
+    "date": "2027-01-06",
+    "note": "Deadline: Wednesday, January 6, 2027"
+   }
+  ],
+  "status": "upcoming",
+  "verified": true,
+  "tags": [
+   "theory"
+  ]
+ },
+ {
   "id": "rma-2027",
   "name": "Music and/as Process Study Group Annual Conference, 2027",
   "series": [
@@ -2234,7 +2340,8 @@ window.EVENTS = [
   "name": "Music and the Extended Mind: A Conference on Musical Intelligence in the 21st Century",
   "series": [],
   "via": [
-   "SMPC Upcoming Related Events"
+   "SMPC Upcoming Related Events",
+   "SMT events listing (community-submitted)"
   ],
   "start": "2027-05-05",
   "end": "2027-05-06",
@@ -2256,6 +2363,34 @@ window.EVENTS = [
    "cognition",
    "performance",
    "technology"
+  ]
+ },
+ {
+  "id": "nova-contemporary-music-meeting-2027-dis",
+  "name": "NOVA Contemporary Music Meeting 2027 – Displaced Sounds: Music and Algorithms",
+  "series": [],
+  "via": [
+   "SMT events listing (community-submitted)"
+  ],
+  "start": "2027-05-05",
+  "end": "2027-05-07",
+  "location": "Mafra (near Lisbon), Portugal",
+  "format": "not stated",
+  "regions": [
+   "Europe"
+  ],
+  "url": "https://societymusictheory.org/events/nova-contemporary-music-meeting-2027-displaced-sounds-music-and-algorithms-2027",
+  "deadlines": [
+   {
+    "type": "deadline",
+    "date": "2026-12-15",
+    "note": "Deadline: Tuesday, December 15, 2026"
+   }
+  ],
+  "status": "upcoming",
+  "verified": true,
+  "tags": [
+   "theory"
   ]
  },
  {
@@ -2291,7 +2426,7 @@ window.EVENTS = [
   "start": "2027-05-17",
   "end": "2027-05-20",
   "location": "University of Ottawa, Canada",
-  "format": "not stated",
+  "format": "in-person",
   "regions": [
    "North America"
   ],
@@ -2304,6 +2439,10 @@ window.EVENTS = [
    {
     "type": "notification",
     "date": "2027-01-15"
+   },
+   {
+    "type": "registration",
+    "date": "2027-02-15"
    }
   ],
   "status": "upcoming",
@@ -2313,11 +2452,68 @@ window.EVENTS = [
   ]
  },
  {
+  "id": "music-theory-midwest-annual-conference-2027",
+  "name": "Music Theory Midwest Annual Conference",
+  "series": [],
+  "via": [
+   "SMT events listing (community-submitted)"
+  ],
+  "start": "2027-05-20",
+  "end": "2027-05-22",
+  "location": "Michigan State University (East Lansing, MI)",
+  "format": "not stated",
+  "regions": [
+   "North America"
+  ],
+  "url": "https://societymusictheory.org/events/music-theory-midwest-annual-conerence-2027",
+  "deadlines": [
+   {
+    "type": "deadline",
+    "date": "2027-01-31",
+    "note": "Deadline: Sunday, January 31, 2027"
+   }
+  ],
+  "status": "upcoming",
+  "verified": true,
+  "tags": [
+   "theory"
+  ]
+ },
+ {
+  "id": "world-music-symposium-uwec-2027",
+  "name": "World Music Symposium @ UWEC",
+  "series": [],
+  "via": [
+   "SMT events listing (community-submitted)"
+  ],
+  "start": "2027-05-20",
+  "end": "2027-05-21",
+  "location": "University of Wisconsin-Eau Claire",
+  "format": "not stated",
+  "regions": [
+   "North America"
+  ],
+  "url": "https://societymusictheory.org/events/world-music-symposium-uwec-2027",
+  "deadlines": [
+   {
+    "type": "deadline",
+    "date": "2026-12-15",
+    "note": "Deadline: Tuesday, December 15, 2026"
+   }
+  ],
+  "status": "upcoming",
+  "verified": true,
+  "tags": [
+   "theory"
+  ]
+ },
+ {
   "id": "music-and-the-moving-image-conference-xx-2027",
   "name": "Music and the Moving Image Conference XXIII",
   "series": [],
   "via": [
-   "SMPC Upcoming Related Events"
+   "SMPC Upcoming Related Events",
+   "SMT events listing (community-submitted)"
   ],
   "start": "2027-05-21",
   "end": "2027-05-23",
@@ -2336,7 +2532,36 @@ window.EVENTS = [
   "status": "upcoming",
   "verified": true,
   "tags": [
-   "cognition"
+   "cognition",
+   "theory"
+  ]
+ },
+ {
+  "id": "polystylism-in-music-and-the-arts-2027",
+  "name": "Polystylism in Music and the Arts",
+  "series": [],
+  "via": [
+   "SMT events listing (community-submitted)"
+  ],
+  "start": "2027-05-27",
+  "end": "2027-05-29",
+  "location": "Novi Sad, Serbia",
+  "format": "not stated",
+  "regions": [
+   "Europe"
+  ],
+  "url": "https://societymusictheory.org/events/polystylism-music-and-arts-2027",
+  "deadlines": [
+   {
+    "type": "deadline",
+    "date": "2027-01-15",
+    "note": "Deadline: Friday, January 15, 2027"
+   }
+  ],
+  "status": "upcoming",
+  "verified": true,
+  "tags": [
+   "theory"
   ]
  },
  {
@@ -2360,6 +2585,66 @@ window.EVENTS = [
   "tags": [
    "cognition",
    "neuroscience"
+  ]
+ },
+ {
+  "id": "third-international-symposium-on-musical-2027",
+  "name": "Third International Symposium on Musical Topics and Topic Theory",
+  "series": [],
+  "via": [
+   "SMT events listing (community-submitted)"
+  ],
+  "start": "2027-05-27",
+  "end": "2027-05-29",
+  "location": "University of Northern Colorado Campus",
+  "format": "in-person",
+  "regions": [
+   "North America"
+  ],
+  "url": "https://societymusictheory.org/events/third-international-symposium-musical-topics-and-topic-theory-2027",
+  "deadlines": [
+   {
+    "type": "deadline",
+    "date": "2026-11-23",
+    "note": "Deadline: Monday, November 23, 2026"
+   }
+  ],
+  "status": "upcoming",
+  "verified": true,
+  "tags": [
+   "theory"
+  ]
+ },
+ {
+  "id": "teaching-composition-a-symposium-on-musi-2027",
+  "name": "Teaching Composition: A Symposium on Music Composition Pedagogy",
+  "series": [],
+  "via": [
+   "SMT events listing (community-submitted)"
+  ],
+  "start": "2027-06-03",
+  "end": "2027-06-05",
+  "location": "University of Utah, Salt Lake City, UT",
+  "format": "not stated",
+  "regions": [
+   "North America"
+  ],
+  "url": "https://societymusictheory.org/events/teaching-composition-symposium-music-composition-pedagogy-2027",
+  "deadlines": [
+   {
+    "type": "deadline",
+    "date": "2026-11-30",
+    "note": "Deadline: Monday, November 30, 2026"
+   },
+   {
+    "type": "notification",
+    "date": "2026-12-20"
+   }
+  ],
+  "status": "upcoming",
+  "verified": true,
+  "tags": [
+   "theory"
   ]
  },
  {
@@ -2589,11 +2874,48 @@ window.EVENTS = [
    "Europe"
   ],
   "url": "https://nmtc2027.is/",
-  "deadlines": [],
+  "deadlines": [
+   {
+    "type": "early_registration",
+    "date": "2027-02-20"
+   },
+   {
+    "type": "registration",
+    "date": "2027-06-18"
+   }
+  ],
   "status": "upcoming",
   "verified": true,
   "tags": [
    "health"
+  ]
+ },
+ {
+  "id": "north-american-british-music-studies-onl-2027",
+  "name": "North American British Music Studies Online Symposium: Music and Knowledge/Science/Technology",
+  "series": [],
+  "via": [
+   "SMT events listing (community-submitted)"
+  ],
+  "start": "2027-06-24",
+  "end": "2027-06-25",
+  "location": "Zoom",
+  "format": "online",
+  "regions": [
+   "Online only"
+  ],
+  "url": "https://societymusictheory.org/events/north-american-british-music-studies-online-symposium-music-and-knowledge-science-technology",
+  "deadlines": [
+   {
+    "type": "deadline",
+    "date": "2026-11-30",
+    "note": "Deadline: Monday, November 30, 2026"
+   }
+  ],
+  "status": "upcoming",
+  "verified": true,
+  "tags": [
+   "theory"
   ]
  },
  {
@@ -2646,6 +2968,67 @@ window.EVENTS = [
   ]
  },
  {
+  "id": "14-biennial-conference-on-music-since-19-2027",
+  "name": "14 Biennial Conference on Music Since 1900",
+  "series": [],
+  "via": [
+   "SMT events listing (community-submitted)"
+  ],
+  "start": "2027-07-07",
+  "end": "2027-07-09",
+  "location": "Melbourne, Australia",
+  "format": "not stated",
+  "regions": [
+   "Oceania"
+  ],
+  "url": "https://societymusictheory.org/events/14-biennial-conference-music-1900-2027",
+  "deadlines": [
+   {
+    "type": "deadline",
+    "date": "2026-10-18",
+    "note": "Deadline: Sunday, October 18, 2026"
+   }
+  ],
+  "status": "upcoming",
+  "verified": true,
+  "tags": [
+   "theory"
+  ]
+ },
+ {
+  "id": "eighth-performance-studies-international-2027",
+  "name": "Eighth Performance Studies International Conference",
+  "series": [],
+  "via": [
+   "SMT events listing (community-submitted)"
+  ],
+  "start": "2027-07-15",
+  "end": "2027-07-18",
+  "location": "School of Music, University of Leeds, UK",
+  "format": "hybrid",
+  "regions": [
+   "Europe"
+  ],
+  "url": "https://societymusictheory.org/events/eighth-performance-studies-international-conference-2027",
+  "deadlines": [
+   {
+    "type": "deadline",
+    "date": "2026-09-14",
+    "note": "Deadline: Monday, September 14, 2026"
+   },
+   {
+    "type": "notification",
+    "date": null,
+    "note": "January 2027"
+   }
+  ],
+  "status": "upcoming",
+  "verified": true,
+  "tags": [
+   "theory"
+  ]
+ },
+ {
   "id": "ims-2027",
   "name": "IMS2027 \"Musical Ecosystems\" (22nd IMS Congress)",
   "series": [
@@ -2672,6 +3055,38 @@ window.EVENTS = [
   "verified": true,
   "tags": [
    "musicology"
+  ]
+ },
+ {
+  "id": "ijcai-2027-special-track-on-ai-the-arts",
+  "name": "IJCAI 2027 Special Track on AI, the Arts and Creativity",
+  "series": [],
+  "via": [
+   "SMT events listing (community-submitted)"
+  ],
+  "start": "2027-08-07",
+  "end": "2027-08-13",
+  "location": "Kyoto, Japan",
+  "format": "not stated",
+  "regions": [
+   "Asia"
+  ],
+  "url": "https://societymusictheory.org/events/ijcai-2027-special-track-ai-arts-and-creativity-2027",
+  "deadlines": [
+   {
+    "type": "deadline",
+    "date": "2027-01-11",
+    "note": "Deadline: Monday, January 11, 2027"
+   },
+   {
+    "type": "notification",
+    "date": "2027-04-21"
+   }
+  ],
+  "status": "upcoming",
+  "verified": true,
+  "tags": [
+   "theory"
   ]
  },
  {
@@ -2778,7 +3193,33 @@ window.EVENTS = [
    "North America"
   ],
   "url": "https://2027.aimusiccreativity.org/",
-  "deadlines": [],
+  "deadlines": [
+   {
+    "type": "abstract",
+    "date": "2027-02-21"
+   },
+   {
+    "type": "paper",
+    "date": "2027-02-28"
+   },
+   {
+    "type": "notification",
+    "date": "2027-05-03"
+   },
+   {
+    "type": "other",
+    "date": "2027-06-07",
+    "note": "Camera-ready deadline"
+   },
+   {
+    "type": "early_registration",
+    "date": "2027-07-02"
+   },
+   {
+    "type": "registration",
+    "date": "2027-08-08"
+   }
+  ],
   "status": "upcoming",
   "verified": true,
   "tags": [
@@ -2910,6 +3351,16 @@ window.EVENTS = [
    {
     "type": "registration",
     "date": "2027-09-03"
+   },
+   {
+    "type": "other",
+    "date": "2027-06-25",
+    "note": "Revised full and short papers and poster abstracts due: June 25, 2027"
+   },
+   {
+    "type": "other",
+    "date": "2027-07-22",
+    "note": "Registration and payment due for at least one presenting author per accepted full or short paper: July 22, 2027"
    }
   ],
   "status": "upcoming",
@@ -2946,6 +3397,11 @@ window.EVENTS = [
    {
     "type": "notification",
     "date": "2027-07-02"
+   },
+   {
+    "type": "other",
+    "date": "2027-07-16",
+    "note": "Camera ready deadline: July 16, 2027"
    }
   ],
   "status": "upcoming",

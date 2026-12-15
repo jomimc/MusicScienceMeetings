@@ -15,48 +15,61 @@ Generated from `events.yaml` and `sources.yaml` on 2026-12-15 by `scripts/build_
 | 2027-01-21 | [Technology and Agency in Global Music History (IMS Global History of Music SG study day)](https://www.musicology.org/events/technology-and-agency/) | online |  |
 | 2027-02-03 – 2027-02-06 | [Suncoast Music Education Research Symposium XVI](https://www.usf.edu/arts/music/research/center-for-music-education-research/suncoast-music-education-research-symposium/smers-xvi.aspx) | University of South Florida, Tampa, FL, USA (+ livestream) |  |
 | 2027-02-13 | [AMS Greater New York Chapter Meeting](https://www.amsmusicology.org/calendar/ams-greater-new-york-chapter-meeting-6/) | Online |  |
-| 2027-02-19 | [2027 Indiana University 33rd Annual Symposium of Research in Music](https://societymusictheory.org/events/2027-indiana-university-33rd-annual-symposium-research-music-2027) | Bloomington, IN |  |
-| 2027-02-19 – 2027-02-20 | [Music Theory Society of the Mid-Atlantic (25th annual meeting)](https://societymusictheory.org/events/music-theory-society-mid-atlantic-2027) | Virginia Tech, Blacksburg, VA |  |
+| 2027-02-19 – 2027-02-20 | [2027 Indiana University 33rd Annual Symposium of Research in Music](https://societymusictheory.org/events/2027-indiana-university-33rd-annual-symposium-research-music-2027) | Bloomington, IN |  |
+| 2027-02-19 – 2027-02-20 | [Music Theory Society of the Mid-Atlantic (25th annual meeting)](https://societymusictheory.org/events/music-theory-society-mid-atlantic-2027) | Virginia Tech, Blacksburg, VA | 2027-01-03 (notification) |
 | 2027-02-20 | [AMS Southeast Chapter Meeting](https://www.amsmusicology.org/calendar/ams-southeast-chapter-meeting-4/) | Clemson University, South Carolina, USA |  |
-| 2027-02-20 | [Call for Papers - 14th Annual GAMuT Student Conference](https://societymusictheory.org/events/call-papers-14th-annual-gamut-student-conference-2027) | University of North Texas - University Union Building |  |
+| 2027-02-20 | [Call for Papers - 14th Annual GAMuT Student Conference](https://societymusictheory.org/events/call-papers-14th-annual-gamut-student-conference-2027) | University of North Texas - University Union Building | 2027-02-03 (paper) |
 | 2027-02-25 | [Mind, Music, and Body. A cross-disciplinary approach to the musical mind.](https://www.depts.ttu.edu/pragmaticism/about/docs/2026-02-13_CFP-Music-APA-2027.pdf) | Denver, Colorado |  |
 | 2027-03-04 – 2027-03-06 | [Society for Christian Scholarship in Music (2027 annual meeting)](https://societymusictheory.org/events/society-christian-scholarship-music-2027) | Yale Institute of Sacred Music in New Haven, CT |  |
 | 2027-03-05 – 2027-03-07 | [At Play: Performance, Analysis, and Artistic Research](https://www.colorado.edu/music/At-play) | University of Colorado Boulder |  |
 | 2027-03-05 – 2027-03-07 | [IMSEA2027 (9th IMS East Asia regional meeting)](https://www.musicology.org/events/imsea2027/) | Fukuoka, Kyushu University |  |
 | 2027-03-06 | [FSU MTS Forum (44th annual Music Theory Forum)](https://societymusictheory.org/events/fsu-mts-forum-2027) | Florida State University College of Music, Tallahassee, Florida |  |
 | 2027-03-06 – 2027-03-07 | [University of Toronto Music Graduate Conference](https://societymusictheory.org/events/university-toronto-music-graduate-conference-2027) | Edward Johnson Building (Faculty of Music) at the University of Toronto | 2027-01-10 (deadline) |
-| 2027-03-12 | [Northeast Conference of Music Theorists](https://societymusictheory.org/events/northeast-conference-music-theorists-2027) | Mansfield, Connecticut (UConn) | 2027-01-15 (deadline) |
-| 2027-03-13 – 2027-03-14 | [North American Conference on Video Game Music 2027](https://societymusictheory.org/events/north-american-conference-video-game-music-2027-2027) | University of Central Florida; Orlando, Florida |  |
-| 2027-03-13 | [Sharjah Music Symposium: Making Music with/in the Global South](https://societymusictheory.org/events/sharjah-music-symposium-making-music-global-south-2027) | Sharjah, UAE | 2027-01-10 (deadline) |
-| 2027-03-19 | [Joint Conference of the South Central Society for Music Theory and Music Theory Southeast 2027](https://societymusictheory.org/events/joint-conference-south-central-society-music-theory-and-music-theory-southeast-2027-2027) | Georgia State University (Atlanta, GA) |  |
+| 2027-03-12 – 2027-03-13 | [Northeast Conference of Music Theorists](https://societymusictheory.org/events/northeast-conference-music-theorists-2027) | Mansfield, Connecticut (UConn) | 2027-01-15 (deadline) |
+| 2027-03-13 – 2027-03-14 | [North American Conference on Video Game Music 2027](https://societymusictheory.org/events/north-american-conference-video-game-music-2027-2027) | University of Central Florida; Orlando, Florida | 2026-12-18 (notification) |
+| 2027-03-13 – 2027-03-15 | [Sharjah Music Symposium: Making Music with/in the Global South](https://societymusictheory.org/events/sharjah-music-symposium-making-music-global-south-2027) | Sharjah, UAE | 2027-01-10 (deadline) |
+| 2027-03-19 – 2027-03-20 | [Joint Conference of the South Central Society for Music Theory and Music Theory Southeast 2027](https://societymusictheory.org/events/joint-conference-south-central-society-music-theory-and-music-theory-southeast-2027-2027) | Georgia State University (Atlanta, GA) |  |
 | 2027-03-20 – 2027-03-21 | [30th Annual Graduate Students in Music (GSIM) Conference (CUNY Graduate Center)](https://societymusictheory.org/index%2Ephp/events/30th-annual-graduate-students-music-gsim-conference-cuny-graduate-center-2027) | The Graduate Center, CUNY | 2027-01-08 (deadline) |
 | 2027-03-31 – 2027-04-02 | [16th International Conference on Artificial Intelligence in Music, Sound, Art and Design (EvoMUSART 2027)](https://societymusictheory.org/events/16th-international-conference-artificial-intelligence-music-sound-art-and-design-evomusart) | Mainz, Germany |  |
+| 2027-04-01 – 2027-04-03 | [Henselfest](https://societymusictheory.org/events/henselfest-2027) | Berkeley, CA |  |
 | 2027-04-02 – 2027-04-03 | [Institutional Resonances: 2027 Columbia Current Musicology Student Conference](https://societymusictheory.org/events/institutional-resonances-2026) |  | 2027-01-03 (deadline) |
 | 2027-04-03 – 2027-04-04 | [Music Theory Society of New York State annual meeting 2027 (Call for Presentations)](https://societymusictheory.org/events/music-theory-society-new-york-state-annual-meeting-2027) | Hofstra University, Hempstead, NY |  |
 | 2027-04-07 – 2027-04-08 | [Workshop in preparation for a special issue (Journal of Musicological Research): International Music Competitions: Intersections of Art, Society, and Politics](https://societymusictheory.org/events/workshop-preparation-special-issue-journal-musicological-research-2027) | University of Music and Performing Arts Vienna (Austria) |  |
 | 2027-04-09 | [BFE Spring Symposium 2027 (British Forum for Ethnomusicology)](https://bfe.org.uk/conf/bfe-2027-spring-symposium-bath-spa-university) | Bath Spa University, UK | 2026-12-18 (abstract) |
 | 2027-04-10 – 2027-04-11 | [AAWM Special Topics Symposium: Colouring Global Voices - Vocal Timbre in World Music Traditions](https://conferences.iftawm.org/) | Online (hosted by AAWM journal and Centre for Swedish Folk Music and Jazz Research, Sweden) | 2026-12-15 (abstract) |
+| 2027-04-15 – 2027-04-16 | [Emo Con: The Sophomore Album](https://societymusictheory.org/events/emo-con-sophomore-album-2027) | Washington University in St. Louis, MO | 2027-01-14 (deadline) |
 | 2027-04-15 – 2027-04-16 | [SEMPRE Spring Conference 2027](https://sempre.org.uk/conference/sempre-spring-conference-2027/) | King's College London, UK |  |
 | 2027-04-21 – 2027-04-23 | [TENOR 2027](https://orpheusinstituut.be/en/news-and-events/tenor2027) | Ghent, Belgium | 2027-04-04 (registration) |
+| 2027-04-22 – 2027-04-24 | [Sound In/As Theory: Means and Meanings in Motion](https://societymusictheory.org/events/sound-theory-means-and-meanings-motion-2027) | Eastman School of Music, University of Rochester (NY) | 2027-01-06 (deadline) |
 | 2027-04-23 | [Music and/as Process Study Group Annual Conference, 2027](https://www.rma.ac.uk/2026/10/31/call-for-proposals-music-and-as-process-study-group-annual-conference-2027/) | The Open University, Milton Keynes | 2027-01-08 (notification) |
 | 2027-05-05 – 2027-05-06 | [Music and the Extended Mind: A Conference on Musical Intelligence in the 21st Century](https://music.fsu.edu/c21mp/) | Florida State University |  |
+| 2027-05-05 – 2027-05-07 | [NOVA Contemporary Music Meeting 2027 – Displaced Sounds: Music and Algorithms](https://societymusictheory.org/events/nova-contemporary-music-meeting-2027-displaced-sounds-music-and-algorithms-2027) | Mafra (near Lisbon), Portugal | 2026-12-15 (deadline) |
 | 2027-05-16 – 2027-05-21 | [ICASSP 2027 (IEEE International Conference on Acoustics, Speech, and Signal Processing)](https://2027.ieeeicassp.org/) | Toronto, Canada |  |
 | 2027-05-17 – 2027-05-20 | [MHRI 5th Annual Conference (Music and Health Research Institute)](https://www.uottawa.ca/research-innovation/events-all/music-health/fifth-conference) | University of Ottawa, Canada | 2027-01-15 (notification) |
+| 2027-05-20 – 2027-05-22 | [Music Theory Midwest Annual Conference](https://societymusictheory.org/events/music-theory-midwest-annual-conerence-2027) | Michigan State University (East Lansing, MI) | 2027-01-31 (deadline) |
+| 2027-05-20 – 2027-05-21 | [World Music Symposium @ UWEC](https://societymusictheory.org/events/world-music-symposium-uwec-2027) | University of Wisconsin-Eau Claire | 2026-12-15 (deadline) |
 | 2027-05-21 – 2027-05-23 | [Music and the Moving Image Conference XXIII](https://www.musicperception.org/events/music-and-the-moving-image-conference-xxiii) | New York, NY, USA (NYU Steinhardt) |  |
+| 2027-05-27 – 2027-05-29 | [Polystylism in Music and the Arts](https://societymusictheory.org/events/polystylism-music-and-arts-2027) | Novi Sad, Serbia | 2027-01-15 (deadline) |
 | 2027-05-27 – 2027-05-30 | [The Neurosciences and Music IX](https://neuromusic.fondazione-mariani.org/neuromusic_IX) | Tokyo, Japan |  |
+| 2027-05-27 – 2027-05-29 | [Third International Symposium on Musical Topics and Topic Theory](https://societymusictheory.org/events/third-international-symposium-musical-topics-and-topic-theory-2027) | University of Northern Colorado Campus |  |
+| 2027-06-03 – 2027-06-05 | [Teaching Composition: A Symposium on Music Composition Pedagogy](https://societymusictheory.org/events/teaching-composition-symposium-music-composition-pedagogy-2027) | University of Utah, Salt Lake City, UT | 2026-12-20 (notification) |
 | 2027-06-07 – 2027-06-10 | [Music Encoding Conference 2027](https://lists.uni-paderborn.de/pipermail/mei-l/2026/002901.html) | German Historical Institute and Pontifical Institute of Sacred Music, Rome, Italy | 2026-12-18 (paper) |
 | 2027-06-09 – 2027-06-11 | [Musical Care International Conference (inaugural)](https://www.qmu.ac.uk/news-and-events/events-listing/musical-care-international-conference) | Queen Margaret University, near Musselburgh / Edinburgh, UK (+ online) | 2027-02-26 (early registration) |
 | 2027-06-18 – 2027-06-20 | [EAA 2027 Summer School](https://acoustics27.com/) | Ghent, Belgium |  |
 | 2027-06-21 – 2027-06-25 | [Acoustics '27 (joint ASA / EAA meeting)](https://acoustics27.com/) | Brussels, Belgium (SQUARE and Bozar) | 2027-01-25 (abstract) |
 | 2027-06-21 – 2027-06-25 | [ICCC'27 (18th International Conference on Computational Creativity)](https://computationalcreativity.net/iccc27/) | San José, CA, USA | 2027-02-22 (abstract) |
 | 2027-06-21 – 2027-06-25 | [NIME 2027](https://forum.nime.org/t/announcing-nime-2027/1099) | Paris, France (De Vinci Higher Education) |  |
-| 2027-06-23 – 2027-06-26 | [12th Nordic Music Therapy Conference (NMTC 2027)](https://nmtc2027.is/) | Hveragerði, Iceland |  |
+| 2027-06-23 – 2027-06-26 | [12th Nordic Music Therapy Conference (NMTC 2027)](https://nmtc2027.is/) | Hveragerði, Iceland | 2027-02-20 (early registration) |
+| 2027-06-24 – 2027-06-25 | [North American British Music Studies Online Symposium: Music and Knowledge/Science/Technology](https://societymusictheory.org/events/north-american-british-music-studies-online-symposium-music-and-knowledge-science-technology) | Zoom |  |
 | 2027-07-02 – 2027-07-08 | [ICMC Conference 2027](https://icmc2027-taiwan.pages.dev/) | Kainan University, Taoyuan, Taiwan |  |
 | 2027-07-05 – 2027-07-07 | [SMA Annual Meeting 2027](https://www.sma.ac.uk/events/forthcoming/) | Cardiff University |  |
+| 2027-07-07 – 2027-07-09 | [14 Biennial Conference on Music Since 1900](https://societymusictheory.org/events/14-biennial-conference-music-1900-2027) | Melbourne, Australia |  |
+| 2027-07-15 – 2027-07-18 | [Eighth Performance Studies International Conference](https://societymusictheory.org/events/eighth-performance-studies-international-conference-2027) | School of Music, University of Leeds, UK |  |
 | 2027-08-02 – 2027-08-06 | [IMS2027 "Musical Ecosystems" (22nd IMS Congress)](https://ims2027.musicology.org) | Stavanger, Norway |  |
+| 2027-08-07 – 2027-08-13 | [IJCAI 2027 Special Track on AI, the Arts and Creativity](https://societymusictheory.org/events/ijcai-2027-special-track-ai-arts-and-creativity-2027) | Kyoto, Japan | 2027-01-11 (deadline) |
 | 2027-08-12 – 2027-08-14 | [SysMus27 (20th International Conference of Students of Systematic Musicology)](https://www.helsinki.fi/en/conferences/sysmus27) | University of Helsinki, Finland | 2027-02-07 (abstract) |
 | 2027-08-16 – 2027-08-20 | [ICMPC-ESCOM 2027 (19th ICMPC / 13th ESCOM)](https://www.jyu.fi/en/events/icmpc-escom-2027-conference) | Helsinki, Finland | 2027-04-18 (early registration) |
-| 2027-08-18 – 2027-08-20 | [AIMC 2027 (AI Music Creativity Conference)](https://2027.aimusiccreativity.org/) | Montréal, Canada |  |
+| 2027-08-18 – 2027-08-20 | [AIMC 2027 (AI Music Creativity Conference)](https://2027.aimusiccreativity.org/) | Montréal, Canada | 2027-02-21 (abstract) |
 | 2027-08-24 – 2027-08-27 | [DAFx27](https://dafx27.deib.polimi.it/) | Cremona Campus of Politecnico di Milano, Cremona, Italy |  |
 | 2027-09-01 – 2027-09-03 | [Royal Musical Association Annual Conference 2027](https://www.rma.ac.uk/2026/11/27/call-for-proposals-royal-musical-association-annual-conference-2027-university-of-york-1-3-september-2027/) | University of York, UK | 2027-01-31 (abstract) |
 | 2027-09-06 – 2027-09-10 | [ISMIR 2027](https://ismir2027.ismir.net) | Mile End Campus, Queen Mary University of London, UK | 2027-03-09 (abstract) |
@@ -73,24 +86,41 @@ Generated from `events.yaml` and `sources.yaml` on 2026-12-15 by `scripts/build_
 | Deadline | Type | Meeting |
 |---|---|---|
 | 2026-12-15 | abstract — 11:59pm Pacific Time; 350 words max | [AAWM Special Topics Symposium: Colouring Global Voices - Vocal Timbre in World Music Traditions](https://conferences.iftawm.org/) |
+| 2026-12-15 | deadline — Deadline: Tuesday, December 15, 2026 | [NOVA Contemporary Music Meeting 2027 – Displaced Sounds: Music and Algorithms](https://societymusictheory.org/events/nova-contemporary-music-meeting-2027-displaced-sounds-music-and-algorithms-2027) |
+| 2026-12-15 | deadline — Deadline: Tuesday, December 15, 2026 | [World Music Symposium @ UWEC](https://societymusictheory.org/events/world-music-symposium-uwec-2027) |
+| 2026-12-18 | notification | [North American Conference on Video Game Music 2027](https://societymusictheory.org/events/north-american-conference-video-game-music-2027-2027) |
 | 2026-12-18 | abstract | [BFE Spring Symposium 2027 (British Forum for Ethnomusicology)](https://bfe.org.uk/conf/bfe-2027-spring-symposium-bath-spa-university) |
 | 2026-12-18 | paper — Proposal deadline, AoE, 'will not be extended' | [Music Encoding Conference 2027](https://lists.uni-paderborn.de/pipermail/mei-l/2026/002901.html) |
+| 2026-12-20 | notification | [Teaching Composition: A Symposium on Music Composition Pedagogy](https://societymusictheory.org/events/teaching-composition-symposium-music-composition-pedagogy-2027) |
+| 2027-01-03 | notification | [Music Theory Society of the Mid-Atlantic (25th annual meeting)](https://societymusictheory.org/events/music-theory-society-mid-atlantic-2027) |
 | 2027-01-03 | deadline — Deadline: Sunday, January 3, 2027 | [Institutional Resonances: 2027 Columbia Current Musicology Student Conference](https://societymusictheory.org/events/institutional-resonances-2026) |
+| 2027-01-06 | deadline — Deadline: Wednesday, January 6, 2027 | [Sound In/As Theory: Means and Meanings in Motion](https://societymusictheory.org/events/sound-theory-means-and-meanings-motion-2027) |
 | 2027-01-08 | deadline — Deadline: Friday, January 8, 2027 | [30th Annual Graduate Students in Music (GSIM) Conference (CUNY Graduate Center)](https://societymusictheory.org/index%2Ephp/events/30th-annual-graduate-students-music-gsim-conference-cuny-graduate-center-2027) |
 | 2027-01-08 | notification | [Music and/as Process Study Group Annual Conference, 2027](https://www.rma.ac.uk/2026/10/31/call-for-proposals-music-and-as-process-study-group-annual-conference-2027/) |
 | 2027-01-10 | deadline — Deadline: Sunday, January 10, 2027 | [University of Toronto Music Graduate Conference](https://societymusictheory.org/events/university-toronto-music-graduate-conference-2027) |
 | 2027-01-10 | deadline — Deadline: Sunday, January 10, 2027 | [Sharjah Music Symposium: Making Music with/in the Global South](https://societymusictheory.org/events/sharjah-music-symposium-making-music-global-south-2027) |
+| 2027-01-11 | deadline — Deadline: Monday, January 11, 2027 | [IJCAI 2027 Special Track on AI, the Arts and Creativity](https://societymusictheory.org/events/ijcai-2027-special-track-ai-arts-and-creativity-2027) |
+| 2027-01-14 | deadline — Deadline: Thursday, January 14, 2027 | [Emo Con: The Sophomore Album](https://societymusictheory.org/events/emo-con-sophomore-album-2027) |
 | 2027-01-15 | deadline — Deadline: Friday, January 15, 2027 | [Northeast Conference of Music Theorists](https://societymusictheory.org/events/northeast-conference-music-theorists-2027) |
 | 2027-01-15 | notification | [AAWM Special Topics Symposium: Colouring Global Voices - Vocal Timbre in World Music Traditions](https://conferences.iftawm.org/) |
 | 2027-01-15 | notification | [MHRI 5th Annual Conference (Music and Health Research Institute)](https://www.uottawa.ca/research-innovation/events-all/music-health/fifth-conference) |
+| 2027-01-15 | deadline — Deadline: Friday, January 15, 2027 | [Polystylism in Music and the Arts](https://societymusictheory.org/events/polystylism-music-and-arts-2027) |
+| 2027-01-18 | notification | [BFE Spring Symposium 2027 (British Forum for Ethnomusicology)](https://bfe.org.uk/conf/bfe-2027-spring-symposium-bath-spa-university) |
 | 2027-01-22 | call opens | [DLfM 2027 (14th International Conference on Digital Libraries for Musicology)](https://dlfm.info/) |
 | 2027-01-25 | abstract — Also paper submission period for FA27 Proceedings ends | [Acoustics '27 (joint ASA / EAA meeting)](https://acoustics27.com/) |
+| 2027-01-31 | deadline — Deadline: Sunday, January 31, 2027 | [Music Theory Midwest Annual Conference](https://societymusictheory.org/events/music-theory-midwest-annual-conerence-2027) |
 | 2027-01-31 | abstract | [Royal Musical Association Annual Conference 2027](https://www.rma.ac.uk/2026/11/27/call-for-proposals-royal-musical-association-annual-conference-2027-university-of-york-1-3-september-2027/) |
+| 2027-02-01 | notification | [Emo Con: The Sophomore Album](https://societymusictheory.org/events/emo-con-sophomore-album-2027) |
+| 2027-02-03 | paper | [Call for Papers - 14th Annual GAMuT Student Conference](https://societymusictheory.org/events/call-papers-14th-annual-gamut-student-conference-2027) |
 | 2027-02-07 | abstract | [SysMus27 (20th International Conference of Students of Systematic Musicology)](https://www.helsinki.fi/en/conferences/sysmus27) |
 | 2027-02-08 | notification | [Music Encoding Conference 2027](https://lists.uni-paderborn.de/pipermail/mei-l/2026/002901.html) |
+| 2027-02-15 | registration | [MHRI 5th Annual Conference (Music and Health Research Institute)](https://www.uottawa.ca/research-innovation/events-all/music-health/fifth-conference) |
 | 2027-02-15 | paper | [SMT 2027 Annual Meeting (50th)](https://societymusictheory.org/meetings/smt-2027/cfp) |
+| 2027-02-20 | early registration | [12th Nordic Music Therapy Conference (NMTC 2027)](https://nmtc2027.is/) |
+| 2027-02-21 | abstract | [AIMC 2027 (AI Music Creativity Conference)](https://2027.aimusiccreativity.org/) |
 | 2027-02-22 | abstract | [ICCC'27 (18th International Conference on Computational Creativity)](https://computationalcreativity.net/iccc27/) |
 | 2027-02-26 | early registration — early bird; booking link not yet live | [Musical Care International Conference (inaugural)](https://www.qmu.ac.uk/news-and-events/events-listing/musical-care-international-conference) |
+| 2027-02-28 | paper | [AIMC 2027 (AI Music Creativity Conference)](https://2027.aimusiccreativity.org/) |
 | 2027-03-01 | paper | [ICCC'27 (18th International Conference on Computational Creativity)](https://computationalcreativity.net/iccc27/) |
 | 2027-03-01 | notification | [SysMus27 (20th International Conference of Students of Systematic Musicology)](https://www.helsinki.fi/en/conferences/sysmus27) |
 | 2027-03-09 | abstract — tentative | [ISMIR 2027](https://ismir2027.ismir.net) |
@@ -103,15 +133,24 @@ Generated from `events.yaml` and `sources.yaml` on 2026-12-15 by `scripts/build_
 | 2027-04-14 | abstract | [WASPAA 2027](https://waspaa.com/) |
 | 2027-04-18 | early registration | [ICMPC-ESCOM 2027 (19th ICMPC / 13th ESCOM)](https://www.jyu.fi/en/events/icmpc-escom-2027-conference) |
 | 2027-04-21 | notification | [ICCC'27 (18th International Conference on Computational Creativity)](https://computationalcreativity.net/iccc27/) |
+| 2027-04-21 | notification | [IJCAI 2027 Special Track on AI, the Arts and Creativity](https://societymusictheory.org/events/ijcai-2027-special-track-ai-arts-and-creativity-2027) |
 | 2027-04-21 | paper | [WASPAA 2027](https://waspaa.com/) |
 | 2027-05-03 | other — Last changes to abstracts for publication | [Music Encoding Conference 2027](https://lists.uni-paderborn.de/pipermail/mei-l/2026/002901.html) |
+| 2027-05-03 | notification | [AIMC 2027 (AI Music Creativity Conference)](https://2027.aimusiccreativity.org/) |
 | 2027-05-19 | other — Final program release | [Acoustics '27 (joint ASA / EAA meeting)](https://acoustics27.com/) |
 | 2027-06-02 | notification — tentative | [ISMIR 2027](https://ismir2027.ismir.net) |
 | 2027-06-04 | notification | [DLfM 2027 (14th International Conference on Digital Libraries for Musicology)](https://dlfm.info/) |
+| 2027-06-07 | other — Camera-ready deadline | [AIMC 2027 (AI Music Creativity Conference)](https://2027.aimusiccreativity.org/) |
+| 2027-06-18 | registration | [12th Nordic Music Therapy Conference (NMTC 2027)](https://nmtc2027.is/) |
 | 2027-06-23 | other — camera-ready (tentative) | [ISMIR 2027](https://ismir2027.ismir.net) |
+| 2027-06-25 | other — Revised full and short papers and poster abstracts due: June 25, 2027 | [DLfM 2027 (14th International Conference on Digital Libraries for Musicology)](https://dlfm.info/) |
+| 2027-07-02 | early registration | [AIMC 2027 (AI Music Creativity Conference)](https://2027.aimusiccreativity.org/) |
 | 2027-07-02 | notification | [WASPAA 2027](https://waspaa.com/) |
+| 2027-07-16 | other — Camera ready deadline: July 16, 2027 | [WASPAA 2027](https://waspaa.com/) |
+| 2027-07-22 | other — Registration and payment due for at least one presenting author per accepted full or short paper: July 22, 2027 | [DLfM 2027 (14th International Conference on Digital Libraries for Musicology)](https://dlfm.info/) |
 | 2027-07-25 | registration | [SysMus27 (20th International Conference of Students of Systematic Musicology)](https://www.helsinki.fi/en/conferences/sysmus27) |
 | 2027-07-31 | registration | [ICMPC-ESCOM 2027 (19th ICMPC / 13th ESCOM)](https://www.jyu.fi/en/events/icmpc-escom-2027-conference) |
+| 2027-08-08 | registration | [AIMC 2027 (AI Music Creativity Conference)](https://2027.aimusiccreativity.org/) |
 | 2027-08-15 | late registration | [ICMPC-ESCOM 2027 (19th ICMPC / 13th ESCOM)](https://www.jyu.fi/en/events/icmpc-escom-2027-conference) |
 | 2027-09-03 | registration | [DLfM 2027 (14th International Conference on Digital Libraries for Musicology)](https://dlfm.info/) |
 

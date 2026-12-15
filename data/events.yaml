@@ -2014,6 +2014,27 @@
   checked: '2026-11-10'
   tags:
   - musicology
+- id: isps-2027
+  series:
+  - isps
+  name: ISPS 2027
+  type: conference
+  location: Rio de Janeiro, Brazil
+  url: https://performancescience.org/conference/isps-2027/
+  deadlines:
+  - type: call_opens
+    note: January 2027
+  - type: deadline
+    date: '2027-03-15'
+    note: Submissions should be made by 15 March 2027.
+  - type: notification
+    date: '2027-04-15'
+  status: upcoming
+  verified: true
+  source: https://performancescience.org/conference/isps-2027/
+  checked: '2026-12-15'
+  start: '2027-08-03'
+  end: '2027-08-07'
 - id: ijcai-2027-special-track-on-ai-the-arts
   series:
   - smt-events
@@ -2323,23 +2344,6 @@
   verified: true
   source: https://icad.org/
   checked: '2026-11-10'
-- id: isps-2027
-  series:
-  - isps
-  name: ISPS 2027
-  type: conference
-  location: Rio de Janeiro, Brazil
-  url: https://performancescience.org/conference/isps-2027/
-  deadlines:
-  - type: call_opens
-    note: page says call for papers and registration details will be posted in September 2026 (not yet visible as
-      of fetch)
-  status: announced
-  verified: true
-  source: https://performancescience.org/conference/isps-2027/
-  checked: '2026-11-10'
-  notes: Location confirmed; dates still unpublished. Page also contains stale ISPS 2025 Shanghai programme text
-    (29 Oct-1 Nov 2025); ignore.
 - id: rppw-21
   series:
   - rppw

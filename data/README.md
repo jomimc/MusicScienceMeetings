@@ -66,6 +66,7 @@ Generated from `events.yaml` and `sources.yaml` on 2026-12-15 by `scripts/build_
 | 2027-07-07 – 2027-07-09 | [14 Biennial Conference on Music Since 1900](https://societymusictheory.org/events/14-biennial-conference-music-1900-2027) | Melbourne, Australia |  |
 | 2027-07-15 – 2027-07-18 | [Eighth Performance Studies International Conference](https://societymusictheory.org/events/eighth-performance-studies-international-conference-2027) | School of Music, University of Leeds, UK |  |
 | 2027-08-02 – 2027-08-06 | [IMS2027 "Musical Ecosystems" (22nd IMS Congress)](https://ims2027.musicology.org) | Stavanger, Norway |  |
+| 2027-08-03 – 2027-08-07 | [ISPS 2027](https://performancescience.org/conference/isps-2027/) | Rio de Janeiro, Brazil | 2027-03-15 (deadline) |
 | 2027-08-07 – 2027-08-13 | [IJCAI 2027 Special Track on AI, the Arts and Creativity](https://societymusictheory.org/events/ijcai-2027-special-track-ai-arts-and-creativity-2027) | Kyoto, Japan | 2027-01-11 (deadline) |
 | 2027-08-12 – 2027-08-14 | [SysMus27 (20th International Conference of Students of Systematic Musicology)](https://www.helsinki.fi/en/conferences/sysmus27) | University of Helsinki, Finland | 2027-02-07 (abstract) |
 | 2027-08-16 – 2027-08-20 | [ICMPC-ESCOM 2027 (19th ICMPC / 13th ESCOM)](https://www.jyu.fi/en/events/icmpc-escom-2027-conference) | Helsinki, Finland | 2027-04-18 (early registration) |
@@ -125,12 +126,14 @@ Generated from `events.yaml` and `sources.yaml` on 2026-12-15 by `scripts/build_
 | 2027-03-01 | notification | [SysMus27 (20th International Conference of Students of Systematic Musicology)](https://www.helsinki.fi/en/conferences/sysmus27) |
 | 2027-03-09 | abstract — tentative | [ISMIR 2027](https://ismir2027.ismir.net) |
 | 2027-03-15 | early registration — Early bird deadline | [Acoustics '27 (joint ASA / EAA meeting)](https://acoustics27.com/) |
+| 2027-03-15 | deadline — Submissions should be made by 15 March 2027. | [ISPS 2027](https://performancescience.org/conference/isps-2027/) |
 | 2027-03-16 | paper — tentative | [ISMIR 2027](https://ismir2027.ismir.net) |
 | 2027-04-01 | notification — No later than | [IASPM 2027 (24th) "Pop! Goes the World!!!"](https://www.iaspm.net/iaspm-international-conference/) |
 | 2027-04-04 | registration | [TENOR 2027](https://orpheusinstituut.be/en/news-and-events/tenor2027) |
 | 2027-04-05 | registration — Registration deadline for authors | [Music Encoding Conference 2027](https://lists.uni-paderborn.de/pipermail/mei-l/2026/002901.html) |
 | 2027-04-09 | paper | [DLfM 2027 (14th International Conference on Digital Libraries for Musicology)](https://dlfm.info/) |
 | 2027-04-14 | abstract | [WASPAA 2027](https://waspaa.com/) |
+| 2027-04-15 | notification | [ISPS 2027](https://performancescience.org/conference/isps-2027/) |
 | 2027-04-18 | early registration | [ICMPC-ESCOM 2027 (19th ICMPC / 13th ESCOM)](https://www.jyu.fi/en/events/icmpc-escom-2027-conference) |
 | 2027-04-21 | notification | [ICCC'27 (18th International Conference on Computational Creativity)](https://computationalcreativity.net/iccc27/) |
 | 2027-04-21 | notification | [IJCAI 2027 Special Track on AI, the Arts and Creativity](https://societymusictheory.org/events/ijcai-2027-special-track-ai-arts-and-creativity-2027) |
@@ -158,7 +161,6 @@ Generated from `events.yaml` and `sources.yaml` on 2026-12-15 by `scripts/build_
 
 - [Evolang XVII (Nijmegen 2028)](https://www.evolang.org/) — Nijmegen, Netherlands
 - [ICAD 2027 (32nd International Conference on Auditory Display)](https://icad.org/) — Athens, Greece
-- [ISPS 2027](https://performancescience.org/conference/isps-2027/) — Rio de Janeiro, Brazil (Location confirmed; dates still unpublished. Page also contains stale ISPS 2025 Shanghai programme text (29 Oct-1 Nov 2025); ignore.)
 - [RPPW 21](https://www.rppw.org/) — McMaster University, Hamilton, Canada (No dates yet. rppw.org (read 2026-12-15): "Next meeting will be at McMaster University, Canada, in 2028".)
 
 ## Past editions
